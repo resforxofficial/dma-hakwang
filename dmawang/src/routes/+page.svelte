@@ -1,14 +1,11 @@
 <script lang="ts">
-  const n = 1;
-
+  import type { YoutubeVideo, Link } from "#lib/index.ts";
+  import { toggleMode, loadVideos } from "#lib/functions.ts";
   import { onMount } from "svelte";
+
   let isModeActive = $state(false);
   let isSearchActive = $state(false);
   let isSidebarOpen = $state(false);
-  interface Link {
-    href: string;
-    label: string;
-  }
 
   const links: Link[] = [
     { href: "/", label: "홈" },
@@ -18,16 +15,32 @@
     { href: "/contact", label: "독학왕 크레딧" },
   ];
 
+  let youtubeVideos = $state<YoutubeVideo[]>([]);
+  let liveVideos = $state<YoutubeVideo[]>([]);
+  let isVideoLoading = $state(true);
+  let videoError = $state("");
+
+  const latestYoutube = $derived(youtubeVideos[0] ?? null);
+  const latestLive = $derived(liveVideos[0] ?? null);
+
   onMount(() => {
     isModeActive = document.documentElement.classList.contains("dark");
+
+    void loadVideos()
+      .then((data) => {
+        youtubeVideos = data.youtube;
+        liveVideos = data.live;
+      })
+      .catch((error: unknown) => {
+        videoError =
+          error instanceof Error
+            ? error.message
+            : "알 수 없는 오류가 발생했어요.";
+      })
+      .finally(() => {
+        isVideoLoading = false;
+      });
   });
-
-  function toggleMode() {
-    isModeActive = !isModeActive;
-    localStorage.setItem("theme", isModeActive ? "dark" : "light");
-
-    document.documentElement.classList.toggle("dark", isModeActive);
-  }
 </script>
 
 <div class="body" class:active={isModeActive}>
@@ -76,7 +89,7 @@
         <div
           class="dark-light"
           class:active={isModeActive}
-          onclick={toggleMode}
+          onclick={() => {isModeActive = toggleMode(isModeActive)}}
         >
           <i class="bx bx-moon moon"></i>
           <i class="bx bx-sun sun"></i>
@@ -107,13 +120,56 @@
   <section class="hero">
     <img src="/imgs/kkk.jpeg" alt="main banner" />
   </section>
+
   <section class="media-section">
     <div class="media-block">
-      <h2>유튜브 영상</h2>
+      <h2>최신 DMA 편집본</h2>
+
+      {#if isVideoLoading}
+        <p>영상을 불러오는 중...</p>
+      {:else if videoError}
+        <p>{videoError}</p>
+      {:else if latestYoutube}
+        <article class="video-item">
+          <h3>{latestYoutube.snippet.title}</h3>
+
+          <div class="video-frame">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${latestYoutube.id}`}
+              title={latestYoutube.snippet.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+      {:else}
+        <p>등록된 영상이 없습니다.</p>
+      {/if}
     </div>
 
     <div class="media-block">
-      <h2>라이브 영상</h2>
+      <h2>최신 DMA 풀버전 라이브</h2>
+
+      {#if isVideoLoading}
+        <p>영상을 불러오는 중...</p>
+      {:else if videoError}
+        <p>{videoError}</p>
+      {:else if latestLive}
+        <article class="video-item">
+          <h3>{latestLive.snippet.title}</h3>
+
+          <div class="video-frame">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${latestLive.id}`}
+              title={latestLive.snippet.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+      {:else}
+        <p>등록된 라이브 영상이 없습니다.</p>
+      {/if}
     </div>
   </section>
 </div>
