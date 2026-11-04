@@ -11,11 +11,11 @@
   }
 
   const links: Link[] = [
-    { href: "/", label: "Home" },
-    { href: "/about", label: "About" },
-    { href: "/blog", label: "Blog" },
-    { href: "/portfolio", label: "Portfolio" },
-    { href: "/contact", label: "Contact" },
+    { href: "/", label: "홈" },
+    { href: "/about", label: "전체 보기" },
+    { href: "/blog", label: "곡 목록" },
+    { href: "/portfolio", label: "직접 해보기" },
+    { href: "/contact", label: "독학왕 크레딧" },
   ];
 
   onMount(() => {
@@ -41,7 +41,7 @@
           isSidebarOpen = true;
         }}
       ></i>
-      <span class="logo navlogo"><a href="/">CodingLab</a></span>
+      <span class="logo navlogo"><a href="/">독학왕 DMA</a></span>
 
       <div class="menu" class:active={isSidebarOpen}>
         <div class="logo-toggle">
@@ -51,7 +51,7 @@
             class="logo"
             onclick={() => {
               isSidebarOpen = false;
-            }}><a href="/">CodingLab</a></span
+            }}><a href="/">독학왕 DMA</a></span
           >
           <!-- svelte-ignore a11y_click_events_have_key_events -->
           <!-- svelte-ignore a11y_no_static_element_interactions -->
@@ -84,14 +84,14 @@
 
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_no_static_element_interactions -->
-        <div
-          class="searchbox"
-          class:active={isSearchActive}
-          onclick={() => {
-            isSearchActive = !isSearchActive;
-          }}
-        >
-          <div class="searchtoggle" class:active={isSearchActive}>
+        <div class="searchbox" class:active={isSearchActive}>
+          <div
+            class="searchtoggle"
+            class:active={isSearchActive}
+            onclick={() => {
+              isSearchActive = !isSearchActive;
+            }}
+          >
             <i class="bx bx-x cancel"></i>
             <i class="bx bx-search search"></i>
           </div>
@@ -104,4 +104,16 @@
       </div>
     </div>
   </nav>
+  <section class="hero">
+    <img src="/imgs/kkk.jpeg" alt="main banner" />
+  </section>
+  <section class="media-section">
+    <div class="media-block">
+      <h2>유튜브 영상</h2>
+    </div>
+
+    <div class="media-block">
+      <h2>라이브 영상</h2>
+    </div>
+  </section>
 </div>
