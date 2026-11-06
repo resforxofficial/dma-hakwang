@@ -7,6 +7,7 @@
 </script>
 
 <svelte:head>
+	<title>DMA 아카이브</title>
 	<link rel="icon" href={favicon} />
 </svelte:head>
 

@@ -20,6 +20,7 @@ interface YoutubeResponse {
 interface Link {
   href: string;
   label: string;
+  external?: boolean;
 }
 
 export type { YoutubeResponse, YoutubeVideo, Link };

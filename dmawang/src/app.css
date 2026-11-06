@@ -55,7 +55,7 @@ html.dark .dark-light i.moon {
     pointer-events: none;
 }
 
-nav {
+.body > nav {
     position: fixed;
     top: 0;
     left: 0;
@@ -390,6 +390,72 @@ nav .nav-bar .sidebaropen {
     font-size: 1rem;
 }
 
+/* Footer */
+.site-footer {
+    width: 100%;
+    margin-top: 60px;
+    padding: 36px 24px 20px;
+    background-color: var(--nc);
+    color: var(--tc);
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    padding-bottom: 30px;
+}
+
+.footer-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.footer-info p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footer-links a,
+.footer-bottom a {
+    color: var(--tc);
+    text-decoration: none;
+    font-size: 0.85rem;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+    opacity: 1;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+    opacity: 0.75;
+}
+
 @media (max-width: 790px) {
     nav .nav-bar .sidebaropen {
         display: block;
@@ -473,11 +539,20 @@ nav .nav-bar .sidebaropen {
     .video-frame {
         border-radius: 6px;
     }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 24px;
+    }
 }
 
 @media (max-width: 650px) {
     .media-section {
         grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        gap: 16px;
     }
 }
 
@@ -543,5 +618,26 @@ nav .nav-bar .sidebaropen {
 
     .more-link {
         font-size: 0.75rem;
+    }
+
+    .site-footer {
+        padding: 28px 16px 18px;
+    }
+
+    .footer-info h2 {
+        font-size: 1.3rem;
+    }
+
+    .footer-info p {
+        font-size: 0.8rem;
+    }
+
+    .footer-links {
+        gap: 12px 18px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
     }
 }
