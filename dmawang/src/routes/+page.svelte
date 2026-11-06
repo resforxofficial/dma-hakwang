@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { YoutubeVideo, Link } from "#lib/index.ts";
   import { toggleMode, loadVideos } from "#lib/functions.ts";
+  import { mainAwards, grandAwards } from "#lib/data.ts";
   import { onMount } from "svelte";
 
   let isModeActive = $state(false);
@@ -89,7 +90,9 @@
         <div
           class="dark-light"
           class:active={isModeActive}
-          onclick={() => {isModeActive = toggleMode(isModeActive)}}
+          onclick={() => {
+            isModeActive = toggleMode(isModeActive);
+          }}
         >
           <i class="bx bx-moon moon"></i>
           <i class="bx bx-sun sun"></i>
@@ -123,7 +126,16 @@
 
   <section class="media-section">
     <div class="media-block">
-      <h2>최신 DMA 편집본</h2>
+      <div class="block-header">
+        <h2>최신 DMA 편집본</h2>
+        <a
+          href="https://youtu.be/-wc_zL4zPsk?si=j1TgaJuSkhNi9Tok"
+          class="more-link"
+          target="_blank"
+        >
+          더보기 <span>→</span>
+        </a>
+      </div>
 
       {#if isVideoLoading}
         <p>영상을 불러오는 중...</p>
@@ -148,7 +160,16 @@
     </div>
 
     <div class="media-block">
-      <h2>최신 DMA 풀버전 라이브</h2>
+      <div class="block-header">
+        <h2>최신 DMA 풀버전 라이브</h2>
+        <a
+          href="https://www.youtube.com/live/yh00JpS1NvU?si=tysxbX6cMtef0GmQ"
+          class="more-link"
+          target="_blank"
+        >
+          더보기 <span>→</span>
+        </a>
+      </div>
 
       {#if isVideoLoading}
         <p>영상을 불러오는 중...</p>
@@ -170,6 +191,65 @@
       {:else}
         <p>등록된 라이브 영상이 없습니다.</p>
       {/if}
+    </div>
+  </section>
+  <section class="media-section award-section">
+    <div class="media-block">
+      <div class="block-header">
+        <h2>최신 본상 시상 부문</h2>
+        <a href="/about" class="more-link">
+          더보기 <span>→</span>
+        </a>
+      </div>
+
+      <table class="award-table">
+        <thead>
+          <tr>
+            <th>번호</th>
+            <th>시상 부문</th>
+            <th>수상</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {#each mainAwards as award, i}
+            <tr>
+              <td>{i + 1}</td>
+              <td>{award.category}</td>
+              <td>{award.winner}</td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="media-block">
+      <div class="block-header">
+        <h2>최신 대상 시상 부문</h2>
+        <a href="/about" class="more-link">
+          더보기 <span>→</span>
+        </a>
+      </div>
+
+      <table class="award-table">
+        <thead>
+          <tr>
+            <th>번호</th>
+            <th>시상 부문</th>
+            <th>수상</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {#each grandAwards as award, i}
+            <tr>
+              <td>{i + 1}</td>
+              <td>{award.category}</td>
+              <td>{award.winner}</td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
     </div>
   </section>
 </div>

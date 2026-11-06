@@ -317,6 +317,79 @@ nav .nav-bar .sidebaropen {
     color: var(--tc);
 }
 
+.award-section {
+    margin-top: 40px;
+}
+
+.award-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    text-align: left;
+    color: var(--page-text);
+}
+
+.award-table th,
+.award-table td {
+    padding: 14px 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+.award-table th {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--page-text);
+}
+
+.award-table td {
+    font-size: 14px;
+}
+
+.award-table th:first-child,
+.award-table td:first-child {
+    width: 50px;
+    text-align: center;
+}
+
+.award-table tbody tr:hover {
+    background-color: rgba(128, 128, 128, 0.08);
+}
+
+.block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.block-header h2 {
+    font-size: 1.2rem;
+    color: var(--page-text);
+}
+
+.more-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+
+    font-size: 0.8rem;
+    color: var(--page-text);
+    text-decoration: none;
+    opacity: 0.65;
+
+    transition: opacity 0.2s ease;
+}
+
+.more-link:hover {
+    opacity: 1;
+}
+
+.more-link span {
+    font-size: 1rem;
+}
+
 @media (max-width: 790px) {
     nav .nav-bar .sidebaropen {
         display: block;
@@ -392,6 +465,11 @@ nav .nav-bar .sidebaropen {
         grid-template-columns: 1fr;
     }
 
+    .media-block+.media-block {
+        border-left: none;
+        border-top: 1px solid var(--line);
+    }
+
     .video-frame {
         border-radius: 6px;
     }
@@ -419,5 +497,51 @@ nav .nav-bar .sidebaropen {
 
     .hero {
         height: 240px;
+    }
+
+    .award-section {
+        margin: 25px 13px;
+    }
+
+    .award-section .media-block {
+        padding: 17px;
+    }
+
+    .award-section h2 {
+        font-size: 1.2rem;
+    }
+
+    .award-table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .award-table th,
+    .award-table td {
+        padding: 11px 7px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .award-table th:first-child,
+    .award-table td:first-child {
+        width: 36px;
+    }
+
+    .award-table th:nth-child(2),
+    .award-table td:nth-child(2) {
+        width: 52%;
+    }
+
+    .block-header {
+        gap: 8px;
+    }
+
+    .block-header h2 {
+        font-size: 1rem;
+    }
+
+    .more-link {
+        font-size: 0.75rem;
     }
 }
