@@ -1,7 +1,8 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
-	import "../app.css";
+	import "../index.css";
+  import Nav from '#lib/components/nav.svelte';
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -10,5 +11,7 @@
 	<title>DMA 아카이브</title>
 	<link rel="icon" href={favicon} />
 </svelte:head>
+
+<Nav />
 
 {@render children()}
