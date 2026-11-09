@@ -1,0 +1,127 @@
+.about-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 26px 8px 40px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.about-block {
+    width: 100%;
+    padding: 18px 48px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background-color: transparent;
+    color: var(--page-text);
+}
+
+.about-item {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr) 160px;
+    align-items: center;
+    column-gap: 48px;
+    box-sizing: border-box;
+}
+
+.about-thumbnail {
+    width: 100%;
+    height: 32px;
+    border: 1px solid #111;
+    box-sizing: border-box;
+}
+
+.about-description {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+.about-name {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 500;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* 790px */
+@media (max-width: 790px) {
+    .about-block {
+        padding: 16px 24px;
+    }
+
+    .about-item {
+        grid-template-columns: 120px minmax(0, 1fr) 110px;
+        column-gap: 24px;
+    }
+
+    .about-name {
+        font-size: 23px;
+    }
+}
+
+/* 650px */
+@media (max-width: 650px) {
+    .about-block {
+        padding: 16px;
+    }
+
+    .about-item {
+        grid-template-columns: 90px minmax(0, 1fr);
+        column-gap: 16px;
+        row-gap: 4px;
+    }
+
+    .about-thumbnail {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        height: 90px;
+    }
+
+    .about-name {
+        grid-column: 2;
+        grid-row: 1;
+        text-align: left;
+        font-size: 21px;
+    }
+
+    .about-description {
+        grid-column: 2;
+        grid-row: 2;
+        font-size: 14px;
+    }
+}
+
+/* 450px */
+@media (max-width: 450px) {
+    .about-block {
+        padding: 14px 12px;
+    }
+
+    .about-item {
+        grid-template-columns: 72px minmax(0, 1fr);
+        column-gap: 12px;
+    }
+
+    .about-thumbnail {
+        height: 72px;
+    }
+
+    .about-name {
+        font-size: 18px;
+    }
+
+    .about-description {
+        font-size: 13px;
+    }
+}

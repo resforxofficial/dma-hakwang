@@ -3,6 +3,7 @@
   import { loadVideos } from "#lib/functions.ts";
   import { mainAwards, grandAwards } from "#lib/data.ts";
   import { onMount } from "svelte";
+  import "#lib/css/app.css";
 
   let isModeActive = $state(false);
 
@@ -44,10 +45,6 @@
       });
   });
 </script>
-
-<svelte:head>
-  <link rel="stylesheet" href="/app.css">
-</svelte:head>
 
 <div class="body" class:active={isModeActive}>
   <section class="hero">

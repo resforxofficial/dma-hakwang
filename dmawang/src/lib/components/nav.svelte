@@ -2,6 +2,7 @@
   let isModeActive = $state(false);
   import { type Link } from "#lib/index.ts";
   import { toggleMode } from "#lib/functions.ts";
+  import "#lib/css/app.css";
 
   let isSearchActive = $state(false);
   let isSidebarOpen = $state(false);
@@ -14,10 +15,6 @@
     { href: "/contact", label: "독학왕 크레딧" },
   ];
 </script>
-
-<svelte:head>
-    <link rel="stylesheet" href="/app.css">
-</svelte:head>
 
 <nav class="site-nav">
   <div class="nav-bar">
