@@ -1,127 +1,370 @@
 .about-page {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 26px 8px 40px;
+    width: calc(100% - 64px);
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 48px 0 80px;
     box-sizing: border-box;
 
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-}
-
-.about-block {
-    width: 100%;
-    padding: 18px 48px;
-    box-sizing: border-box;
-
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-
-    background-color: transparent;
     color: var(--page-text);
 }
 
-.about-item {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 250px minmax(0, 1fr) 160px;
+.about-section {
+    margin-bottom: 76px;
+}
+
+.about-section-header {
+    display: flex;
     align-items: center;
-    column-gap: 48px;
-    box-sizing: border-box;
+    justify-content: space-between;
+
+    padding-bottom: 26px;
+    border-bottom: 1px solid var(--line);
+}
+
+.about-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-accent {
+    display: block;
+    width: 7px;
+    height: 50px;
+    border-radius: 10px;
+    background: var(--nc);
+}
+
+.about-section-heading h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.about-meta {
+    display: flex;
+    gap: 24px;
+    margin-top: 10px;
+    padding-left: 8px;
+
+    color: var(--tc);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.about-count {
+    color: var(--tc);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* 그룹 내부 소제목 */
+
+.about-group-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.about-group-label span:nth-child(2) {
+    color: var(--tc);
+}
+
+.about-group-label div {
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+}
+
+/* 리스트 */
+
+.about-entry-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.about-entry {
+    display: grid;
+    grid-template-columns: 400px minmax(0, 1fr);
+    gap: 28px;
+
+    padding: 30px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+/* 왼쪽 정보 */
+
+.about-entry-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.about-thumbnail,
+.about-thumbnail-placeholder {
+    flex-shrink: 0;
+    width: 84px;
+    height: 84px;
+    border-radius: 12px;
 }
 
 .about-thumbnail {
-    width: 100%;
-    height: 32px;
-    border: 1px solid #111;
+    display: block;
+    object-fit: contain;
+}
+
+.about-thumbnail-placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--sn);
+    color: var(--page-text);
+
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.about-entry-summary {
+    min-width: 0;
+}
+
+.about-entry-summary h2 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+.about-entry-summary p {
+    margin: 5px 0 8px;
+    color: var(--tc);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.about-external-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #269b59;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.about-external-link span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #25b96b;
+}
+
+/* 오른쪽 기록 */
+
+.about-record-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.about-record {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+
+    min-height: 54px;
+    padding: 10px 14px;
     box-sizing: border-box;
+    border-radius: 15px;
 }
 
-.about-description {
+.about-record--blue {
+    background: rgba(35, 165, 225, 0.12);
+}
+
+.about-record--gray {
+    background: rgba(130, 140, 155, 0.1);
+}
+
+.about-record--orange {
+    background: rgba(255, 164, 75, 0.13);
+}
+
+.about-record-type {
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.about-record--blue .about-record-type {
+    color: #2585c9;
+}
+
+.about-record--gray .about-record-type {
+    color: #747b85;
+}
+
+.about-record--orange .about-record-type {
+    color: #e27437;
+}
+
+.about-record p {
     margin: 0;
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 650;
     line-height: 1.5;
-    overflow-wrap: break-word;
 }
 
-.about-name {
-    margin: 0;
-    font-size: 30px;
-    font-weight: 500;
-    text-align: center;
-    white-space: nowrap;
+.about-record-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 42px;
+    min-height: 38px;
+    padding: 0 11px;
+
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.65);
+    color: #333;
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
 }
 
 /* 790px */
+
 @media (max-width: 790px) {
-    .about-block {
-        padding: 16px 24px;
+    .about-page {
+        width: calc(100% - 40px);
     }
 
-    .about-item {
-        grid-template-columns: 120px minmax(0, 1fr) 110px;
-        column-gap: 24px;
+    .about-entry {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
-    .about-name {
-        font-size: 23px;
+    .about-entry-info {
+        gap: 16px;
+    }
+
+    .about-record {
+        grid-template-columns: 100px minmax(0, 1fr) auto;
     }
 }
 
 /* 650px */
+
 @media (max-width: 650px) {
-    .about-block {
-        padding: 16px;
+    .about-page {
+        width: calc(100% - 32px);
+        padding-top: 32px;
     }
 
-    .about-item {
-        grid-template-columns: 90px minmax(0, 1fr);
-        column-gap: 16px;
-        row-gap: 4px;
+    .about-section {
+        margin-bottom: 52px;
     }
 
-    .about-thumbnail {
-        grid-column: 1;
-        grid-row: 1 / 3;
-        height: 90px;
+    .about-section-heading {
+        gap: 12px;
     }
 
-    .about-name {
-        grid-column: 2;
-        grid-row: 1;
-        text-align: left;
-        font-size: 21px;
+    .about-section-heading h1 {
+        font-size: 25px;
     }
 
-    .about-description {
-        grid-column: 2;
-        grid-row: 2;
+    .about-accent {
+        height: 42px;
+        width: 6px;
+    }
+
+    .about-count {
+        font-size: 12px;
+    }
+
+    .about-entry {
+        padding: 22px 0;
+    }
+
+    .about-record {
+        grid-template-columns: 75px minmax(0, 1fr) auto;
+        gap: 10px;
+    }
+
+    .about-record p {
         font-size: 14px;
     }
 }
 
 /* 450px */
+
 @media (max-width: 450px) {
-    .about-block {
-        padding: 14px 12px;
+    .about-page {
+        width: calc(100% - 24px);
+        padding-top: 24px;
     }
 
-    .about-item {
-        grid-template-columns: 72px minmax(0, 1fr);
-        column-gap: 12px;
+    .about-section-header {
+        align-items: flex-end;
+        padding-bottom: 18px;
     }
 
-    .about-thumbnail {
-        height: 72px;
+    .about-section-heading h1 {
+        font-size: 21px;
     }
 
-    .about-name {
-        font-size: 18px;
+    .about-meta {
+        gap: 12px;
+        font-size: 11px;
     }
 
-    .about-description {
+    .about-count {
+        font-size: 10px;
+        text-align: right;
+    }
+
+    .about-thumbnail,
+    .about-thumbnail-placeholder {
+        width: 68px;
+        height: 68px;
+    }
+
+    .about-entry-summary h2 {
+        font-size: 16px;
+    }
+
+    .about-entry-summary p {
+        font-size: 12px;
+    }
+
+    .about-record {
+        grid-template-columns: 1fr auto;
+        gap: 6px 10px;
+        padding: 12px;
+    }
+
+    .about-record-type {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .about-record p {
+        grid-column: 1;
+        grid-row: 2;
         font-size: 13px;
+    }
+
+    .about-record-action {
+        grid-column: 2;
+        grid-row: 1 / 3;
     }
 }

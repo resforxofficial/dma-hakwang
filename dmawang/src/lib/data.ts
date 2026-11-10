@@ -14,45 +14,34 @@ const grandAwards = [
     { category: "2025 올해의 앨범 (렁만픽)", winner: "\'전체 보기\'에 표기" },
 ];
 
-const aboutGroups = [
-    {
-        id: "group-1",
-        items: Array.from({ length: 5 }, (_, i) => ({
-            id: `first-${i}`,
-            name: "누구누구",
-            description:
-                "이곳에는 인물이나 콘텐츠에 대한 긴 소개 글이 들어갑니다. 글이 길어지면 자연스럽게 다음 줄로 넘어가며 여러 줄로 표시됩니다. 실제 소개 내용을 이곳에 작성하면 됩니다.",
-        })),
-    },
-    {
-        id: "group-2",
-        items: Array.from({ length: 5 }, (_, i) => ({
-            id: `second-${i}`,
-            name: "누구누구",
-            description:
-                "두 번째 블록의 소개 내용입니다. 이곳에도 인물이나 콘텐츠에 대한 긴 설명을 작성할 수 있습니다.",
-        })),
-    },
-];
+import { type AboutSection } from '#lib/index.ts';
 
-const aboutGroups2 = [
+const aboutSections: AboutSection[] = [
     {
-        id: "group-1",
-        items: [
+        id: "intro",
+        title: "2025 올해의 신인",
+        meta: ["혼성 그룹", "4세대"],
+        entries: [
             {
-                id: "first-1",
-                name: "누구누구",
-                thumbnail: "/images/about/person1.jpg",
-                description: "소개 내용이 들어가는 영역입니다."
+                title: "올데이 프로젝트",
+                thumbnail: "https://i.namu.wiki/i/1CG9hOnlyqR3FGfnQANz4V_xX0VoJZ8iClN4fLcPNluiVUizyCFljHfin6eMT0ahkMB3z4zkx0Xd9iO7_hsbFJcYF-qHdhAysG34qn2d00BOJbceqJPo9-oSwk3s_69aESP666xYqkGzc5knimUbXg.webp",
+                externalUrl: "https://youtu.be/VjvzYjU1mY0?si=5vyjcZPpfsFn2HSY",
+                externalLabel: "YouTube에서 보기 →",
+                records: [
+                    {
+                        type: "내용",
+                        text: "올데이프로젝트는 단순한 자극형 퍼포먼스에 머무르지 않고 멤버 개개인의 캐릭터와 파트를 정교하게 설계한 맞춤형 트랙 구성으로 신인답지 않은 완성도를 보여줬다. 가볍고 패턴적인 사운드 위에 끊임없이 변주되는 비트와 리듬을 얹어 지루함을 걷어냈으며 퍼포먼스 중심의 영상 선택 역시 음악의 구조적 강점을 극대화했다.",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "투어스",
+                        tone: "gray",
+                    },
+                ],
             },
-            {
-                id: "first-2",
-                name: "누구누구",
-                thumbnail: "/images/about/person2.jpg",
-                description: "두 번째 소개 내용입니다."
-            }
-        ]
-    }
+        ],
+    },
 ];
 
-export { mainAwards, grandAwards, aboutGroups, aboutGroups2 };
+export { mainAwards, grandAwards, aboutSections };

@@ -23,4 +23,29 @@ interface Link {
   external?: boolean;
 }
 
-export type { YoutubeResponse, YoutubeVideo, Link };
+type AboutRecord = {
+  type: string;
+  text: string;
+  tone: "blue" | "gray" | "orange";
+  actionLabel?: string;
+  actionUrl?: string;
+};
+
+type AboutEntry = {
+  title: string;
+  subtitle?: string;
+  thumbnail: string;
+  externalUrl?: string;
+  externalLabel?: string;
+  records: AboutRecord[];
+};
+
+type AboutSection = {
+  id: string;
+  title: string;
+  meta: string[];
+  groupLabel?: string;
+  entries: AboutEntry[];
+};
+
+export type { YoutubeResponse, YoutubeVideo, Link, AboutRecord, AboutEntry, AboutSection };
