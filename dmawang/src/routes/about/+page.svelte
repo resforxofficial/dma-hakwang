@@ -3,10 +3,6 @@
   import { aboutSections } from '#lib/data.ts';
 </script>
 
-<svelte:head>
-  <title>About | 독학왕 DMA</title>
-</svelte:head>
-
 <main class="about-page">
   {#each aboutSections as section (section.id)}
     <section class="about-section">

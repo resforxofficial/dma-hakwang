@@ -243,6 +243,29 @@
 
 /* 790px */
 
+@media (max-width: 920px) {
+    .about-entry {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+}
+
+/* 830px */
+@media (max-width: 850px) {
+    .about-entry {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .about-entry-info {
+        gap: 16px;
+    }
+
+    .about-record {
+        grid-template-columns: 100px minmax(0, 1fr) auto;
+    }
+}
+
 @media (max-width: 790px) {
     .about-page {
         width: calc(100% - 40px);
@@ -301,7 +324,7 @@
     }
 
     .about-record p {
-        font-size: 14px;
+        font-size: 15px;
     }
 }
 
@@ -360,7 +383,7 @@
     .about-record p {
         grid-column: 1;
         grid-row: 2;
-        font-size: 13px;
+        font-size: 15px;
     }
 
     .about-record-action {

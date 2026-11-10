@@ -9,10 +9,10 @@
 
   const links: Link[] = [
     { href: "/", label: "홈" },
-    { href: "/about", label: "전체 보기" },
-    { href: "/blog", label: "곡 목록" },
+    { href: "/about", label: "본상 목록" },
+    { href: "/blog", label: "대상 목록" },
     { href: "/portfolio", label: "직접 해보기" },
-    { href: "/contact", label: "독학왕 크레딧" },
+    { href: "/contact", label: "렁만픽 목록" },
   ];
 </script>
 
@@ -32,11 +32,13 @@
       <div class="logo-toggle">
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_no_static_element_interactions -->
+        <!-- svelte-ignore a11y_missing_attribute -->
         <span
           class="logo"
+          style="cursor: pointer;"
           onclick={() => {
             isSidebarOpen = false;
-          }}><a href="/">독학왕 DMA</a></span
+          }}><a>독학왕 DMA</a></span
         >
         <!-- svelte-ignore a11y_click_events_have_key_events -->
         <!-- svelte-ignore a11y_no_static_element_interactions -->
@@ -50,7 +52,15 @@
 
       <ul class="nav-links">
         {#each links as link (link.href)}
-          <li><a href={link.href}>{link.label}</a></li>
+          <!-- svelte-ignore a11y_click_events_have_key_events -->
+          <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
+          <li
+            onclick={() => {
+              isSidebarOpen = false;
+            }}
+          >
+            <a href={link.href}>{link.label}</a>
+          </li>
         {/each}
       </ul>
     </div>
