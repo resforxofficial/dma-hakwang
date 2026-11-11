@@ -122,6 +122,31 @@ const aboutSections: AboutSection[] = [
             },
         ],
     },
+    {
+        id: "intro",
+        title: "",
+        meta: ["", ""],
+        entries: [
+            {
+                title: "",
+                thumbnail: "",
+                externalUrl: "",
+                externalLabel: "",
+                records: [
+                    {
+                        type: "",
+                        text: "",
+                        tone: "blue",
+                    },
+                    {
+                        type: "",
+                        text: "",
+                        tone: "gray",
+                    },
+                ],
+            },
+        ],
+    },
 ];
 
 export { mainAwards, grandAwards, aboutSections };
