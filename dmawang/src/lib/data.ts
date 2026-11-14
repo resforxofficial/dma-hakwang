@@ -123,15 +123,93 @@ const aboutSections: AboutSection[] = [
         ],
     },
     {
-        id: "intro",
-        title: "",
-        meta: ["", ""],
+        id: "intro5",
+        title: "2025 올해의 신청곡",
+        meta: ["남자", "솔로"],
         entries: [
             {
-                title: "",
-                thumbnail: "",
-                externalUrl: "",
-                externalLabel: "",
+                title: "이승윤: 역성",
+                thumbnail: "https://i.namu.wiki/i/tVZSCbYc-FlFI6m0pr8YTN9npjcOjyP_8tKJX0GQVPiwV0bYWSm2IolXnFCVrxL0c2yAcpvCuK7Y_RnDbIQVuQF_FD0wrIenDIBPrMmwKZNPS7BufRIhvkVwSIMsjtLzKYs1zgcgANTtns8UO979nQ.webp",
+                externalUrl: "https://youtu.be/QCHeVs1GvrE?si=XqY7_1gnodiQo4j0",
+                externalLabel: "YouTube에서 보기 →",
+                records: [
+                    {
+                        type: "내용",
+                        text: "이승윤 역성은 지난해 한국대중음악상을 휩쓸며 음악적 완성도를 증명한 지난 해 가장 인상적인 록 음악이다. 이는 뚜렷한 기승전결 위에 구축된 구조와 후렴에서 터져나오는 에너지가 분명한 곡이다. 이승윤 특유의 감정선이 자연스럽게 흐르는 전개와 앨범 전체의 서사를 관통하는 밀도 높은 가사는 곡의 몰입도를 한층 끌어올린다. 때문에 청자는 그의 감정에 자연스럽게 동화되고 점점 고조되는 에너지를 체감할 수 있다. 역성은 음악이 줄수 있는 청각적 쾌감을 극대화한 작품으로 이승윤의 록 음악이 도달한 하나의 정점을 보여준다.",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "피원하모니 - I See U, 스트레이키즈 한 - 1, 2, 3, 4, 5",
+                        tone: "gray",
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: "intro6",
+        title: "2025 올해의 포텐셜",
+        meta: ["남자", "4세대"],
+        entries: [
+            {
+                title: "보이넥스트도어",
+                thumbnail: "https://i.namu.wiki/i/4QScH6SHclMYEwm7_ZhDnTAuJdgzn5QRV_Ik0mY9Ba-77n1oVf2Vixl-hHqvmpCj4t5UiNPlV2eQXFhJsC6DBEDUODtxZXKOlp1roSGSGuJoX29QON6hSUaU71mSrwKX_3J47e3cwgPAzeef1IP6SA.webp",
+                externalUrl: "https://namu.wiki/w/BOYNEXTDOOR",
+                externalLabel: "나무위키에서 보기 →",
+                records: [
+                    {
+                        type: "내용",
+                        text: "보이넥스트도어는 올해 분명히 자기 몫 이상을 해낸 팀이다. 등장부터 신인이라는 수식어가 무색할 정도로 음악 컨셉트 팀 컬러 전반에서 안정적인 성과를 보여줬고 그 행보를 인정받듯 현재는 대중과 팬덤 양쪽에서 동시에 반응을 이끌어낸 전무후무한 팀이다. 하지만 더 인상적인건 이 팀의 올해 활약이 정점처럼 느껴지지 않는다는 점이다. 이미 완성도 높은 결과를 냈음에도 불구하고 음악적 확장성 멤버 개개인의 성장과 콘셉트의 확장 여지가 여전히 또렷하다.",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "미야오",
+                        tone: "gray",
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: "intro7",
+        title: "2025 올해의 퍼포먼스",
+        meta: ["여자", "4세대"],
+        entries: [
+            {
+                title: "제니 - like JENNIE",
+                thumbnail: "https://i.namu.wiki/i/QlHsLYcO159hoE9F1PHtXyAtzckdtRX8wSAmS_-KVJ2lq4GZm55q5BLpyZ73rRXd2MU3Ly7E2xlkVD6NKtO7W1CxZK_gLQ-q78oiutd1yhBPO77gWOZrZRp7W1Eqe0BbQv80eUoo2nsA6-CZM-maww.webp",
+                externalUrl: "https://youtu.be/JSFG-IE8n_c?si=buyJk2bSCKDGHbfr",
+                externalLabel: "YouTube에서 보기 →",
+                records: [
+                    {
+                        type: "내용",
+                        text: "퍼포먼스를 잘 모르는 사람이 봐도 이 무대는 처음부터 압도적이다. 강렬한 비트 위에 제니와 대규모 댄서들이 만들어내는 직선적인 군무 빠르게 변하는 스타일과 비주얼이 화면을 밀어붙인다. 화려한 안무와 칼같은 동선 속에서도 시선은 자연스럽게 제니에게 고정되고 무대의 에너지는 끝까지 떨어지지 않는다. 기술을 이해하지 않아도 비트 움직임 분위기만으로 멋있다고 느끼게 만드는 퍼포먼스. 그래서 이 무대는 설명이 필요없는 올해 가장 직관적인 퍼포먼스로 기억된다.",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "연준 - GGUM",
+                        tone: "gray",
+                    },
+                ],
+            },
+        ],
+    },
+];
+
+const grandsSections: AboutSection[] = [
+    {
+        id: "intro1",
+        title: "2025 올해의 아이돌",
+        meta: ["남자", "4세대"],
+        entries: [
+            {
+                title: "보이넥스트도어",
+                thumbnail: "https://i.namu.wiki/i/QH6hOI5nqGCShm5Fy1ceJQReV8V1Pn1Zfy2DleeLQl-MTZ95wBeYb1USCygYcowkp8VB7Du9kxYmv5aUiwXg_xUNzd5NXxufOX5A3mUxOoh2kfbXqtxet06jU2W9FCwI5dGw0dsCXRwqYrxshq_f1Q.webp",
+                externalUrl: "https://namu.wiki/w/BOYNEXTDOOR",
+                externalLabel: "나무위키에서 보기 →",
                 records: [
                     {
                         type: "",
@@ -144,9 +222,16 @@ const aboutSections: AboutSection[] = [
                         tone: "gray",
                     },
                 ],
+                candidates: [
+                    {
+                        title: "",
+                        thumbnail: "",
+                        description: ""
+                    }
+                ],
             },
         ],
     },
 ];
 
-export { mainAwards, grandAwards, aboutSections };
+export { mainAwards, grandAwards, aboutSections, grandsSections };

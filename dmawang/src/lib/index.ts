@@ -23,6 +23,12 @@ interface Link {
   external?: boolean;
 }
 
+type AboutCandidate = {
+  title: string;
+  thumbnail?: string;
+  description: string;
+};
+
 type AboutRecord = {
   type: string;
   text: string;
@@ -38,6 +44,7 @@ type AboutEntry = {
   externalUrl?: string;
   externalLabel?: string;
   records: AboutRecord[];
+  candidates?: AboutCandidate[];
 };
 
 type AboutSection = {

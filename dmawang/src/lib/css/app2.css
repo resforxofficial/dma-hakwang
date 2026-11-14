@@ -1,10 +1,15 @@
+/* About 페이지 전용 색상 */
+.award-year-select {
+    --award-muted: #737d90;
+    --award-arrow: #68768a;
+}
+
 .about-page {
     width: calc(100% - 64px);
     max-width: 1800px;
     margin: 0 auto;
     padding: 48px 0 80px;
     box-sizing: border-box;
-
     color: var(--page-text);
 }
 
@@ -16,7 +21,6 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding-bottom: 26px;
     border-bottom: 1px solid var(--line);
 }
@@ -46,7 +50,6 @@
     gap: 24px;
     margin-top: 10px;
     padding-left: 8px;
-
     color: var(--tc);
     font-size: 13px;
     font-weight: 600;
@@ -65,7 +68,6 @@
     align-items: center;
     gap: 12px;
     margin: 28px 0;
-
     font-size: 14px;
     font-weight: 700;
 }
@@ -91,7 +93,6 @@
     display: grid;
     grid-template-columns: 400px minmax(0, 1fr);
     gap: 28px;
-
     padding: 30px 0;
     border-bottom: 1px solid var(--line);
 }
@@ -122,10 +123,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
-
     background: var(--sn);
     color: var(--page-text);
-
     font-size: 20px;
     font-weight: 800;
 }
@@ -152,7 +151,6 @@
     display: inline-flex;
     align-items: center;
     gap: 7px;
-
     color: #269b59;
     font-size: 13px;
     font-weight: 700;
@@ -180,7 +178,6 @@
     grid-template-columns: 160px minmax(0, 1fr) auto;
     align-items: center;
     gap: 16px;
-
     min-height: 54px;
     padding: 10px 14px;
     box-sizing: border-box;
@@ -227,19 +224,228 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     min-width: 42px;
     min-height: 38px;
     padding: 0 11px;
-
     border-radius: 12px;
     background: rgba(255, 255, 255, 0.65);
     color: #333;
-
     font-size: 13px;
     font-weight: 700;
     text-decoration: none;
 }
+
+.award-year-select {
+    width: min(760px, calc(100% - 48px));
+    min-height: 65vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.award-year-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.award-year-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--award-muted);
+}
+
+.award-year-header h1 {
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 750;
+    color: var(--page-text);
+}
+
+.award-year-header p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--award-muted);
+}
+
+.award-year-list {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+}
+
+.award-year-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-height: 92px;
+    padding: 0 18px;
+    box-sizing: border-box;
+    border-bottom: 1px solid var(--line);
+    color: var(--page-text);
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.award-year-number {
+    font-size: 20px;
+    font-weight: 750;
+    color: var(--award-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.award-year-label {
+    flex: 1;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.award-year-arrow {
+    font-size: 23px;
+    color: var(--award-muted);
+    transition:
+        transform 0.2s,
+        color 0.2s;
+}
+
+.award-year-item:hover {
+    background-color: rgba(35, 165, 225, 0.07);
+}
+
+.award-year-item:hover .award-year-arrow {
+    color: #2585c9;
+    transform: translateX(6px);
+}
+
+/* 대상 전용 아코디언 */
+
+.about-entry--accordion {
+    grid-template-columns: 400px minmax(0, 1fr) 40px;
+}
+
+/* 펼침 버튼 */
+
+.about-candidate-toggle {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 0;
+    background: transparent;
+
+    color: var(--tc);
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+
+    align-self: center;
+    justify-self: center;
+}
+
+.about-candidate-toggle span {
+    transition: transform 0.3s ease;
+    display: block;
+    line-height: 1;
+}
+
+.about-candidate-toggle.open span {
+    transform: rotate(180deg);
+}
+
+.about-candidate-toggle:hover {
+    background: transparent;
+    color: #2585c9;
+}
+
+.about-candidate-toggle:focus-visible {
+    outline: 2px solid #2585c9;
+    outline-offset: 2px;
+}
+
+/* 후보 영역 */
+
+.about-candidate-panel {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding-top: 0;
+    border-top: 0 solid var(--line);
+
+    transition:
+        max-height 0.25s ease,
+        opacity 0.25s ease,
+        padding 0.25s ease;
+}
+
+.about-candidate-panel.open {
+    max-height: 1200px;
+    opacity: 1;
+    padding-top: 20px;
+    border-top-width: 1px;
+}
+
+.about-candidate-panel[hidden] {
+    display: none;
+}
+
+.about-candidate-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.about-candidate-heading span {
+    color: var(--tc);
+    font-size: 12px;
+}
+
+.about-candidate-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 24px;
+}
+
+.about-candidate-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: 8px 0;
+}
+
+.about-candidate-thumbnail {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 9px;
+    object-fit: contain;
+}
+
+.about-candidate-info {
+    min-width: 0;
+}
+
+.about-candidate-info h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.about-candidate-info p {
+    margin: 4px 0 0;
+    color: var(--tc);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* 태블릿 */
 
 /* 790px */
 
@@ -247,6 +453,23 @@
     .about-entry {
         grid-template-columns: minmax(0, 1fr);
         gap: 20px;
+    }
+
+    .about-entry--accordion {
+        grid-template-columns: minmax(0, 1fr) 40px;
+    }
+
+    .about-entry--accordion .about-record-list {
+        grid-column: 1 / -1;
+    }
+
+    .about-entry--accordion .about-candidate-panel {
+        grid-column: 1 / -1;
+    }
+
+    .about-entry--accordion .about-candidate-toggle {
+        grid-column: 2;
+        grid-row: 1;
     }
 }
 
@@ -325,6 +548,37 @@
 
     .about-record p {
         font-size: 15px;
+    }
+
+    .award-year-select {
+        width: calc(100% - 32px);
+    }
+
+    .award-year-header h1 {
+        font-size: 27px;
+    }
+
+    .award-year-item {
+        min-height: 78px;
+        gap: 16px;
+        padding: 0 10px;
+    }
+
+    .award-year-label {
+        font-size: 15px;
+    }
+
+    .award-year-number {
+        font-size: 17px;
+    }
+
+    .about-candidate-list {
+        grid-template-columns: 1fr;
+    }
+
+    .about-candidate-thumbnail {
+        width: 46px;
+        height: 46px;
     }
 }
 
