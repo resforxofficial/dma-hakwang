@@ -212,21 +212,36 @@ const grandsSections: AboutSection[] = [
                 externalLabel: "나무위키에서 보기 →",
                 records: [
                     {
-                        type: "",
-                        text: "",
+                        type: "내용",
+                        text: "데뷔때부터 그 성과를 입증하듯 커리어하이의 커리어하이를 달성하던 보이넥스트도어는 올해 3번의 컴백에서 한번은 대중들에게 다가섰고 두번째는 그들의 음악이 무엇인지 공고히 했으며 세번째로는 마치 그 둘을 합친거같이 보넥도스러운 대중적인 음악으로 음원과 음반 모두 올해 음악 시장을 휩쓸었다. 아무리 포지션 구분이 흐려진 요즘 아이돌 씬이라지만 보이넥스트도어는 누가 보컬이고 랩 댄스가 강점인지 파악 하기 어려울 정도로 멤버 전원이 육각형 아이돌이다. 이들에게 꾸준히 언급되는 안정적인 라이브와 화려한 퍼포먼스는 올해 룰라팔루자 시카고 무대를 통해 더욱 뚜렷하게 증명됐고 글로벌 아이돌로의 입지 역시 함께 확장했다. 그결과로 보이넥스트도어의 올해는 성과와 성장 모두에서 가장 또렷하게 기억될 한 해라고 할만하다.",
                         tone: "blue",
                     },
                     {
-                        type: "",
-                        text: "",
+                        type: "지난 수상",
+                        text: "없음",
                         tone: "gray",
                     },
                 ],
                 candidates: [
                     {
-                        title: "",
-                        thumbnail: "",
-                        description: ""
+                        title: "엔믹스",
+                        thumbnail: "https://i.namu.wiki/i/kyXe6u74fSVbuSjNRiJovjDM5_4Aq50kzDMeffJiobuYjl5u23A47VcEKlR3C6h42RpzDkeVaoxOHHMG538l8oLfQmvGXpbxE1CuyolA8MR1-DdqBvRGOYaOYMzsyE2Q37Kx8x7D54x07CmAfdq1kw.webp",
+                    },
+                    {
+                        title: "보이넥스트도어",
+                        thumbnail: "https://i.namu.wiki/i/QH6hOI5nqGCShm5Fy1ceJQReV8V1Pn1Zfy2DleeLQl-MTZ95wBeYb1USCygYcowkp8VB7Du9kxYmv5aUiwXg_xUNzd5NXxufOX5A3mUxOoh2kfbXqtxet06jU2W9FCwI5dGw0dsCXRwqYrxshq_f1Q.webp"
+                    },
+                    {
+                        title: "스트레이키즈",
+                        thumbnail: "https://i.namu.wiki/i/fQSDAPdcxvqpTezNfHbCmXpQsAsZV-uZbh8KbMXkp2HgV_ISonb6EL-RIn03fNVdXKYDjovjihpSn4fQKmMXPyHKjOMdfETjBcRU2q2Ld9AJH87TqSl3gLZHc8l0LbZI2p6jQgS7DHyv78--sraJtw.webp"
+                    },
+                    {
+                        title: "올데이프로젝트",
+                        thumbnail: "https://i.namu.wiki/i/X8QpfkJ7zbUCh18niNhgMTLgq90h6OB7Es_KIXXw5L4qVJ3dJH1rbwFuCzY1ZvunarrhB5aT86kDprPacowdoiyIC0DMHCo6FPX7gYvabzjKMGQTCHHMHjW24vp04lXNj1hNpEVhlEhhl5bCkqo-9g.webp"
+                    },
+                    {
+                        title: "아이브",
+                        thumbnail: "https://i.namu.wiki/i/vdSXXfJ5DBz0Zsio_XLH7A6yNMaFEImAEExg_Zx-5P5j2SlweLtlpLVbJSyf-ir5XOZwrowhBZU6pObHxxJDuiaHxpbhs7gv-60DmP77iYz1tafEsi2yZXS9fSt223uNEifIkhXNLoM8y8SypHPd_Q.webp"
                     }
                 ],
             },

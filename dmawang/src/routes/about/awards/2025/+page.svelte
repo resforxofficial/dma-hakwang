@@ -1,6 +1,7 @@
 <script lang="ts">
   import "#lib/css/app2.css";
   import { aboutSections } from "#lib/data.ts";
+  import "#lib/css/mdq.css";
 </script>
 
 <main class="about-page">

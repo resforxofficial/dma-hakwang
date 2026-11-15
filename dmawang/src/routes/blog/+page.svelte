@@ -1,6 +1,7 @@
 <script lang="ts">
   const awardYears = [2024, 2025];
   import "#lib/css/app2.css";
+  import "#lib/css/mdq.css";
 </script>
 
 <main class="about-page">

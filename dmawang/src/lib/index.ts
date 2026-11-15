@@ -26,7 +26,6 @@ interface Link {
 type AboutCandidate = {
   title: string;
   thumbnail?: string;
-  description: string;
 };
 
 type AboutRecord = {

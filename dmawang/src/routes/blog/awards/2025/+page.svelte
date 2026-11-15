@@ -1,6 +1,7 @@
 <script lang="ts">
   import "#lib/css/app2.css";
   import { grandsSections } from "#lib/data.ts";
+  import "#lib/css/mdq.css";
 
   let expandedCandidates = $state<Record<string, boolean>>({});
 </script>
@@ -140,7 +141,6 @@
 
                       <div class="about-candidate-info">
                         <h3>{candidate.title}</h3>
-                        <p>{candidate.description}</p>
                       </div>
                     </div>
                   {/each}

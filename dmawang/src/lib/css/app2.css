@@ -382,15 +382,16 @@
         padding 0.25s ease;
 }
 
+.about-entry--accordion .about-candidate-panel {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
 .about-candidate-panel.open {
-    max-height: 1200px;
+    max-height: 600px;
     opacity: 1;
     padding-top: 20px;
     border-top-width: 1px;
-}
-
-.about-candidate-panel[hidden] {
-    display: none;
 }
 
 .about-candidate-heading {
@@ -408,24 +409,24 @@
 
 .about-candidate-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 12px 24px;
 }
 
 .about-candidate-item {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 35px;
     min-width: 0;
     padding: 8px 0;
 }
 
 .about-candidate-thumbnail {
+    width: 70px;
+    height: 70px;
     flex-shrink: 0;
-    width: 52px;
-    height: 52px;
-    border-radius: 9px;
-    object-fit: contain;
+    border-radius: 10px;
+    object-fit: cover;
 }
 
 .about-candidate-info {
@@ -434,214 +435,6 @@
 
 .about-candidate-info h3 {
     margin: 0;
-    font-size: 14px;
+    font-size: 25px;
     font-weight: 700;
-}
-
-.about-candidate-info p {
-    margin: 4px 0 0;
-    color: var(--tc);
-    font-size: 13px;
-    line-height: 1.5;
-}
-
-/* 태블릿 */
-
-/* 790px */
-
-@media (max-width: 920px) {
-    .about-entry {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
-    }
-
-    .about-entry--accordion {
-        grid-template-columns: minmax(0, 1fr) 40px;
-    }
-
-    .about-entry--accordion .about-record-list {
-        grid-column: 1 / -1;
-    }
-
-    .about-entry--accordion .about-candidate-panel {
-        grid-column: 1 / -1;
-    }
-
-    .about-entry--accordion .about-candidate-toggle {
-        grid-column: 2;
-        grid-row: 1;
-    }
-}
-
-/* 830px */
-@media (max-width: 850px) {
-    .about-entry {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 20px;
-    }
-
-    .about-entry-info {
-        gap: 16px;
-    }
-
-    .about-record {
-        grid-template-columns: 100px minmax(0, 1fr) auto;
-    }
-}
-
-@media (max-width: 790px) {
-    .about-page {
-        width: calc(100% - 40px);
-    }
-
-    .about-entry {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .about-entry-info {
-        gap: 16px;
-    }
-
-    .about-record {
-        grid-template-columns: 100px minmax(0, 1fr) auto;
-    }
-}
-
-/* 650px */
-
-@media (max-width: 650px) {
-    .about-page {
-        width: calc(100% - 32px);
-        padding-top: 32px;
-    }
-
-    .about-section {
-        margin-bottom: 52px;
-    }
-
-    .about-section-heading {
-        gap: 12px;
-    }
-
-    .about-section-heading h1 {
-        font-size: 25px;
-    }
-
-    .about-accent {
-        height: 42px;
-        width: 6px;
-    }
-
-    .about-count {
-        font-size: 12px;
-    }
-
-    .about-entry {
-        padding: 22px 0;
-    }
-
-    .about-record {
-        grid-template-columns: 75px minmax(0, 1fr) auto;
-        gap: 10px;
-    }
-
-    .about-record p {
-        font-size: 15px;
-    }
-
-    .award-year-select {
-        width: calc(100% - 32px);
-    }
-
-    .award-year-header h1 {
-        font-size: 27px;
-    }
-
-    .award-year-item {
-        min-height: 78px;
-        gap: 16px;
-        padding: 0 10px;
-    }
-
-    .award-year-label {
-        font-size: 15px;
-    }
-
-    .award-year-number {
-        font-size: 17px;
-    }
-
-    .about-candidate-list {
-        grid-template-columns: 1fr;
-    }
-
-    .about-candidate-thumbnail {
-        width: 46px;
-        height: 46px;
-    }
-}
-
-/* 450px */
-
-@media (max-width: 450px) {
-    .about-page {
-        width: calc(100% - 24px);
-        padding-top: 24px;
-    }
-
-    .about-section-header {
-        align-items: flex-end;
-        padding-bottom: 18px;
-    }
-
-    .about-section-heading h1 {
-        font-size: 21px;
-    }
-
-    .about-meta {
-        gap: 12px;
-        font-size: 11px;
-    }
-
-    .about-count {
-        font-size: 10px;
-        text-align: right;
-    }
-
-    .about-thumbnail,
-    .about-thumbnail-placeholder {
-        width: 68px;
-        height: 68px;
-    }
-
-    .about-entry-summary h2 {
-        font-size: 16px;
-    }
-
-    .about-entry-summary p {
-        font-size: 12px;
-    }
-
-    .about-record {
-        grid-template-columns: 1fr auto;
-        gap: 6px 10px;
-        padding: 12px;
-    }
-
-    .about-record-type {
-        grid-column: 1;
-        grid-row: 1;
-    }
-
-    .about-record p {
-        grid-column: 1;
-        grid-row: 2;
-        font-size: 15px;
-    }
-
-    .about-record-action {
-        grid-column: 2;
-        grid-row: 1 / 3;
-    }
 }
