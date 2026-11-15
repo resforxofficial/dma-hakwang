@@ -178,7 +178,7 @@ const aboutSections: AboutSection[] = [
         meta: ["여자", "4세대"],
         entries: [
             {
-                title: "제니 - like JENNIE",
+                title: "제니: like JENNIE",
                 thumbnail: "https://i.namu.wiki/i/QlHsLYcO159hoE9F1PHtXyAtzckdtRX8wSAmS_-KVJ2lq4GZm55q5BLpyZ73rRXd2MU3Ly7E2xlkVD6NKtO7W1CxZK_gLQ-q78oiutd1yhBPO77gWOZrZRp7W1Eqe0BbQv80eUoo2nsA6-CZM-maww.webp",
                 externalUrl: "https://youtu.be/JSFG-IE8n_c?si=buyJk2bSCKDGHbfr",
                 externalLabel: "YouTube에서 보기 →",
@@ -247,6 +247,53 @@ const grandsSections: AboutSection[] = [
             },
         ],
     },
+    {
+        id: "intro2",
+        title: "",
+        meta: ["", ""],
+        entries: [
+            {
+                title: "",
+                thumbnail: "",
+                externalUrl: "",
+                externalLabel: "",
+                records: [
+                    {
+                        type: "",
+                        text: "",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "에스파 - Armageddon",
+                        tone: "gray",
+                    },
+                ],
+                candidates: [
+                    {
+                        title: "올데이프로젝트 - Famous",
+                        thumbnail: "https://i.namu.wiki/i/6qvvtqBTXqosR_sDZQaeohQTmrwqkia5JlPA-YS7yfLxW3hLy0lAbyU9zFyoHPSF7tR9LOkARDhPE7L1s1r_WBv_PNVX1uguwdVEY5pFgmdJHjFEp6SQZ1AIeh-RxvjSbX3bIZfwm7XcC81MPuqtWQ.webp"
+                    },
+                    {
+                        title: "엔믹스 - 블루 발렌타인",
+                        thumbnail: "https://i.namu.wiki/i/kyXe6u74fSVbuSjNRiJovjDM5_4Aq50kzDMeffJiobuYjl5u23A47VcEKlR3C6h42RpzDkeVaoxOHHMG538l8oLfQmvGXpbxE1CuyolA8MR1-DdqBvRGOYaOYMzsyE2Q37Kx8x7D54x07CmAfdq1kw.webp"
+                    },
+                    {
+                        title: "코르티스 - What You Want",
+                        thumbnail: "https://i.namu.wiki/i/lxjeSna8-q7k4EYkfxxVd3L-mFLCgZJkcx8s2NLwAmS5DPfNfIN3H2lONohEinCMqZ1s6Ef1GaUO3hMjVdtODRrTT023WuabOAUJcazl5d2hhOtnyIW1JcwpzPh3gDEyz9ucDau6fb3sT7c6MEDmvQ.webp"
+                    },
+                    {
+                        title: "아이브 - REBEL HEART",
+                        thumbnail: "https://i.namu.wiki/i/vdSXXfJ5DBz0Zsio_XLH7A6yNMaFEImAEExg_Zx-5P5j2SlweLtlpLVbJSyf-ir5XOZwrowhBZU6pObHxxJDuiaHxpbhs7gv-60DmP77iYz1tafEsi2yZXS9fSt223uNEifIkhXNLoM8y8SypHPd_Q.webp"
+                    },
+                    {
+                        title: "보이넥스트도어 - 오늘만 I LOVE YOU"
+                    }
+                ],
+            },
+        ],
+    },
+
 ];
 
 export { mainAwards, grandAwards, aboutSections, grandsSections };
