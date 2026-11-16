@@ -287,7 +287,8 @@ const grandsSections: AboutSection[] = [
                         thumbnail: "https://i.namu.wiki/i/vdSXXfJ5DBz0Zsio_XLH7A6yNMaFEImAEExg_Zx-5P5j2SlweLtlpLVbJSyf-ir5XOZwrowhBZU6pObHxxJDuiaHxpbhs7gv-60DmP77iYz1tafEsi2yZXS9fSt223uNEifIkhXNLoM8y8SypHPd_Q.webp"
                     },
                     {
-                        title: "보이넥스트도어 - 오늘만 I LOVE YOU"
+                        title: "보이넥스트도어 - 오늘만 I LOVE YOU",
+                        thumbnail: "https://i.namu.wiki/i/mKKofbyRYvNfkOP2TIR6T4sm3LUp5Tt0WLB358CQt437BWR9uC3HE2WhC6SnmRYTvuVDkA0mVa_3cIzgOdJTZTwjnfhh56Fk05wdBMRg0msXq-WOwkpq5UElXUuixQ1bf8I5lQo8ImMCmPyivnQnCw.webp"
                     }
                 ],
             },

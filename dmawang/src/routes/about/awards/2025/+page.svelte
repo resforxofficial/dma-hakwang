@@ -1,5 +1,5 @@
 <script lang="ts">
-  import "#lib/css/app2.css";
+  import "#lib/css/megaato.css";
   import { aboutSections } from "#lib/data.ts";
   import "#lib/css/mdq.css";
 </script>
