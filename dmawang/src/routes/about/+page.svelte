@@ -1,7 +1,7 @@
 <script lang="ts">
-  const awardYears = [2024, 2025];
   import "#lib/css/megaato.css";
   import "#lib/css/mdq.css";
+  const awardYears = [2024, 2025];
 </script>
 
 <main class="about-page">

@@ -1,7 +1,7 @@
 <script lang="ts">
   import "#lib/css/megaato.css";
-  import { grandsSections } from "#lib/data.ts";
   import "#lib/css/mdq.css";
+  import { grandsSections } from "#lib/data.ts";
 
   let expandedCandidates = $state<Record<string, boolean>>({});
 </script>

@@ -1,7 +1,7 @@
 <script lang="ts">
   import "#lib/css/megaato.css";
-  import { aboutSections } from "#lib/data.ts";
   import "#lib/css/mdq.css";
+  import { aboutSections } from "#lib/data.ts";
 </script>
 
 <main class="about-page">
