@@ -249,18 +249,18 @@ const grandsSections: AboutSection[] = [
     },
     {
         id: "intro2",
-        title: "",
-        meta: ["", ""],
+        title: "2025 올해의 노래",
+        meta: ["여자", "4세대"],
         entries: [
             {
-                title: "",
-                thumbnail: "",
-                externalUrl: "",
-                externalLabel: "",
+                title: "엔믹스: Blue Valentine",
+                thumbnail: "https://i.namu.wiki/i/kyXe6u74fSVbuSjNRiJovjDM5_4Aq50kzDMeffJiobuYjl5u23A47VcEKlR3C6h42RpzDkeVaoxOHHMG538l8oLfQmvGXpbxE1CuyolA8MR1-DdqBvRGOYaOYMzsyE2Q37Kx8x7D54x07CmAfdq1kw.webp",
+                externalUrl: "https://youtu.be/EmeW6li6bbo?si=Tqh4eHj_wvOpkF-O",
+                externalLabel: "YouTube에서 보기 →",
                 records: [
                     {
-                        type: "",
-                        text: "",
+                        type: "내용",
+                        text: "2025년에 수없이 많은 K-POP 곡이 쏟아졌지만 끝까지 가장 편안하게 그리고 가장 오래 귀에 남아있던 노래는 블루 발렌타인이었다. 이 곡은 듣는 이를 설득하려 들지 않는다. 대신 자연스럽게 있고 반복 재생을 요구하며 결국 하나의 기준이 된다. 엔믹스는 이 노래를 통해 실험의 단계를 지나 자신들의 음악을 가장 듣기 좋은 형태로 완성했다. 보컬은 기능이 아니라 감정이 되었고 구조는 전략이 아니라 흐름이 되었다. 그결과 블루 발렌타인은 화제성이나 순간적인 중독을 넘어 2025년 통틀어 가장 부담없이 손이 가고 가장 신뢰할 수 있었던 노래로 남았다. 올해 발표된 수많은 곡들 가운데 가장 듣기 좋았던 곡은 바로 이노래다.",
                         tone: "blue",
                     },
                     {
@@ -289,6 +289,53 @@ const grandsSections: AboutSection[] = [
                     {
                         title: "보이넥스트도어 - 오늘만 I LOVE YOU",
                         thumbnail: "https://i.namu.wiki/i/mKKofbyRYvNfkOP2TIR6T4sm3LUp5Tt0WLB358CQt437BWR9uC3HE2WhC6SnmRYTvuVDkA0mVa_3cIzgOdJTZTwjnfhh56Fk05wdBMRg0msXq-WOwkpq5UElXUuixQ1bf8I5lQo8ImMCmPyivnQnCw.webp"
+                    }
+                ],
+            },
+        ],
+    },
+    {
+        id: "intro3",
+        title: "2025 올해의 앨범",
+        meta: ["여자", "4세대"],
+        entries: [
+            {
+                title: "엔믹스: Fe3O4 FORWARD",
+                thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH_ydFU4T6XWMd-T5jmP448opARnZyIs1StHEtcIoftigO7RH31deqC6aMdKrxXHzQBNXjgS4vk4Ugd7ZIhON1qsKLyAepGtIwrVZBKlzsWadmVyg3U_zzo6Dvov_Y20Q7cKw-u3IOgaZeBstkFDKHy0.webp",
+                externalUrl: "https://youtu.be/DafpkGlehbY?si=VZfXPaPJScRxYTeX",
+                externalLabel: "YouTube에서 보기 →",
+                records: [
+                    {
+                        type: "내용",
+                        text: "이 EP는 타이틀과 수록곡의 경계가 사실상 무의미하게 느껴질 만큼 거의 모든 트랙이 같은 무게감으로 다가오는 앨범이다. 정규 1집이 엔믹스의 세계를 확장한 작품이었다면 이 EP는 그 세계 ",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "데이식스 - Fourever",
+                        tone: "gray",
+                    },
+                ],
+                candidates: [
+                    {
+                        title: "코르티스: COLOR OUTSIDE THE LINES",
+                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWHzQa0a1mbxa9NmoiHvoN-Hs2rk3ShjaxzWcBRQNpzmZ72bkkszunXbKgH8HPtAdSNF-wK9tWZ50ytMyktvCDMzL_Ipi_KEPuGLQxSny5XX2aOdy5IZ8V2LIJpz9hOzvLxldLiRV8Gs9Qs0Qh6rOQbZY.webp"
+                    },
+                    {
+                        title: "엔믹스: Blue Valentine",
+                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWHxxs4-HZk-D95kKoslYTVQwn-fOMvUCFi-NZWIv4nSJ2xwN6dWNL02ayViyFLZUH6p8GROI9ijwi_pcwrU59ZY-E9OFa9oDSEKH8ttdNtb8A-3vDM5eX0Zo9JwUVnQcq4FaSEUL2wqNrSKTfUq_I8tg.webp"
+                    },
+                    {
+                        title: "라이즈: ODYSSEY",
+                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH65uw3N1KH2Y7alJ5aIrQ7GNzI2qoCDkAmBlnGR66I0kA3UJfCmo-BxRwOT2_jnMbAZJPB0hzrz8yNQJ3Opo967t3u2Iq8tHUUzZwf4n7buIQJnAOSeK2B1XipzPhmjakXqveiTAzgWdl07wCyV4tfQ.webp"
+                    },
+                    {
+                        title: "엔믹스: Fe3O4 FORWARD",
+                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH_ydFU4T6XWMd-T5jmP448opARnZyIs1StHEtcIoftigO7RH31deqC6aMdKrxXHzQBNXjgS4vk4Ugd7ZIhON1qsKLyAepGtIwrVZBKlzsWadmVyg3U_zzo6Dvov_Y20Q7cKw-u3IOgaZeBstkFDKHy0.webp"
+                    },
+                    {
+                        title: "제니: Ruby",
+                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH-_nj8TTc9gbwX0LHTtmsJ9td1ikQ1gdc_iJR4pg5bVNvNbbE5sfsFYj4vqxPJ1NVFUb9JBOdM_7DPhaYLL3zWZufJX_GG78mZQwA3SSMSyXT_Nq5_DuLo_ReM7lGfyPdm_n2KaX2-dZfrMeOWyNV2c.webp"
                     }
                 ],
             },
