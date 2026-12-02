@@ -141,7 +141,7 @@
     <div class="media-block">
       <div class="block-header">
         <h2>최신 대상 시상 부문</h2>
-        <a href="/about" class="more-link">
+        <a href="/blog" class="more-link">
           더보기 <span>→</span>
         </a>
       </div>

@@ -25,7 +25,7 @@ const aboutSections: AboutSection[] = [
             {
                 title: "올데이 프로젝트",
                 thumbnail:
-                    "https://i.namu.wiki/i/1CG9hOnlyqR3FGfnQANz4V_xX0VoJZ8iClN4fLcPNluiVUizyCFljHfin6eMT0ahkMB3z4zkx0Xd9iO7_hsbFJcYF-qHdhAysG34qn2d00BOJbceqJPo9-oSwk3s_69aESP666xYqkGzc5knimUbXg.webp",
+                    "https://image.bugsm.co.kr/album/images/200/41214/4121434.jpg?version=20260306032521",
                 externalUrl: "https://youtu.be/VjvzYjU1mY0?si=5vyjcZPpfsFn2HSY",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
@@ -51,7 +51,7 @@ const aboutSections: AboutSection[] = [
             {
                 title: "이프아이",
                 thumbnail:
-                    "https://i.namu.wiki/i/2Izm9LH40RHNAuDM5THxGCBxkfZr2sSQiNTlMAW0rLr7ug8Yq8qlUE8cqmnEmw4ItMT9M4GzFhtQlnRQiHrKROS0YSvhX4T9YWjdTrVtOR97GFTLLLxrzXdB3sv_j3o5h2ZdEwgA9_KU0GbweV5JKw.webp",
+                    "https://image.bugsm.co.kr/album/images/200/207145/20714508.jpg?version=20261029131114",
                 externalUrl: "https://youtu.be/I_msu2-4UAU?si=Lyba1KglZTv3gwf3",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
@@ -104,7 +104,7 @@ const aboutSections: AboutSection[] = [
             {
                 title: "엔믹스: High Horse",
                 thumbnail:
-                    "https://i.namu.wiki/i/2Q8ks5L4onVl_Fpf6blQ4p00jB4RygiCJPK_7wRnlC9USjmLWWaEaPoJgzDZA1wFtw4Y_kKvOU_PdS8aFH_kdnFI52F66I0AJXEW3-D1WUp_WYDhYSLqtBUZ9J7Vk6kTGR6lZokkYZ8-CmMOwQcHhQ.webp",
+                    "https://image.bugsm.co.kr/album/images/200/207092/20709260.jpg?version=20261029131020",
                 externalUrl: "https://youtu.be/jy0qJC6IbgY?si=8a9f7YrbNSDGNSPu",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
@@ -115,7 +115,7 @@ const aboutSections: AboutSection[] = [
                     },
                     {
                         type: "지난 수상",
-                        text: "QWER - 안녕 나의 슬픔",
+                        text: "QWER: 안녕 나의 슬픔",
                         tone: "gray",
                     },
                 ],
@@ -129,7 +129,8 @@ const aboutSections: AboutSection[] = [
         entries: [
             {
                 title: "이승윤: 역성",
-                thumbnail: "https://i.namu.wiki/i/tVZSCbYc-FlFI6m0pr8YTN9npjcOjyP_8tKJX0GQVPiwV0bYWSm2IolXnFCVrxL0c2yAcpvCuK7Y_RnDbIQVuQF_FD0wrIenDIBPrMmwKZNPS7BufRIhvkVwSIMsjtLzKYs1zgcgANTtns8UO979nQ.webp",
+                thumbnail:
+                    "https://image.bugsm.co.kr/album/images/200/41089/4108900.jpg?version=20261027053027",
                 externalUrl: "https://youtu.be/QCHeVs1GvrE?si=XqY7_1gnodiQo4j0",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
@@ -140,7 +141,7 @@ const aboutSections: AboutSection[] = [
                     },
                     {
                         type: "지난 수상",
-                        text: "피원하모니 - I See U, 스트레이키즈 한 - 1, 2, 3, 4, 5",
+                        text: "피원하모니: I See U, 스트레이키즈 한: 1, 2, 3, 4, 5",
                         tone: "gray",
                     },
                 ],
@@ -154,7 +155,8 @@ const aboutSections: AboutSection[] = [
         entries: [
             {
                 title: "보이넥스트도어",
-                thumbnail: "https://i.namu.wiki/i/4QScH6SHclMYEwm7_ZhDnTAuJdgzn5QRV_Ik0mY9Ba-77n1oVf2Vixl-hHqvmpCj4t5UiNPlV2eQXFhJsC6DBEDUODtxZXKOlp1roSGSGuJoX29QON6hSUaU71mSrwKX_3J47e3cwgPAzeef1IP6SA.webp",
+                thumbnail:
+                    "https://image.bugsm.co.kr/album/images/200/41125/4112558.jpg?version=20250108011423",
                 externalUrl: "https://namu.wiki/w/BOYNEXTDOOR",
                 externalLabel: "나무위키에서 보기 →",
                 records: [
@@ -179,7 +181,8 @@ const aboutSections: AboutSection[] = [
         entries: [
             {
                 title: "제니: like JENNIE",
-                thumbnail: "https://i.namu.wiki/i/QlHsLYcO159hoE9F1PHtXyAtzckdtRX8wSAmS_-KVJ2lq4GZm55q5BLpyZ73rRXd2MU3Ly7E2xlkVD6NKtO7W1CxZK_gLQ-q78oiutd1yhBPO77gWOZrZRp7W1Eqe0BbQv80eUoo2nsA6-CZM-maww.webp",
+                thumbnail:
+                    "https://image.bugsm.co.kr/album/images/200/41159/4115971.jpg?version=20261027053947",
                 externalUrl: "https://youtu.be/JSFG-IE8n_c?si=buyJk2bSCKDGHbfr",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
@@ -190,7 +193,7 @@ const aboutSections: AboutSection[] = [
                     },
                     {
                         type: "지난 수상",
-                        text: "연준 - GGUM",
+                        text: "연준: GGUM",
                         tone: "gray",
                     },
                 ],
@@ -207,7 +210,8 @@ const grandsSections: AboutSection[] = [
         entries: [
             {
                 title: "보이넥스트도어",
-                thumbnail: "https://i.namu.wiki/i/QH6hOI5nqGCShm5Fy1ceJQReV8V1Pn1Zfy2DleeLQl-MTZ95wBeYb1USCygYcowkp8VB7Du9kxYmv5aUiwXg_xUNzd5NXxufOX5A3mUxOoh2kfbXqtxet06jU2W9FCwI5dGw0dsCXRwqYrxshq_f1Q.webp",
+                thumbnail:
+                    "https://image.bugsm.co.kr/album/images/200/41310/4131052.jpg?version=20251024004042",
                 externalUrl: "https://namu.wiki/w/BOYNEXTDOOR",
                 externalLabel: "나무위키에서 보기 →",
                 records: [
@@ -225,24 +229,29 @@ const grandsSections: AboutSection[] = [
                 candidates: [
                     {
                         title: "엔믹스",
-                        thumbnail: "https://i.namu.wiki/i/kyXe6u74fSVbuSjNRiJovjDM5_4Aq50kzDMeffJiobuYjl5u23A47VcEKlR3C6h42RpzDkeVaoxOHHMG538l8oLfQmvGXpbxE1CuyolA8MR1-DdqBvRGOYaOYMzsyE2Q37Kx8x7D54x07CmAfdq1kw.webp",
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739",
                     },
                     {
                         title: "보이넥스트도어",
-                        thumbnail: "https://i.namu.wiki/i/QH6hOI5nqGCShm5Fy1ceJQReV8V1Pn1Zfy2DleeLQl-MTZ95wBeYb1USCygYcowkp8VB7Du9kxYmv5aUiwXg_xUNzd5NXxufOX5A3mUxOoh2kfbXqtxet06jU2W9FCwI5dGw0dsCXRwqYrxshq_f1Q.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41310/4131052.jpg?version=20251024004042",
                     },
                     {
                         title: "스트레이키즈",
-                        thumbnail: "https://i.namu.wiki/i/fQSDAPdcxvqpTezNfHbCmXpQsAsZV-uZbh8KbMXkp2HgV_ISonb6EL-RIn03fNVdXKYDjovjihpSn4fQKmMXPyHKjOMdfETjBcRU2q2Ld9AJH87TqSl3gLZHc8l0LbZI2p6jQgS7DHyv78--sraJtw.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/207497/20749731.jpg?version=20261029131651",
                     },
                     {
                         title: "올데이프로젝트",
-                        thumbnail: "https://i.namu.wiki/i/X8QpfkJ7zbUCh18niNhgMTLgq90h6OB7Es_KIXXw5L4qVJ3dJH1rbwFuCzY1ZvunarrhB5aT86kDprPacowdoiyIC0DMHCo6FPX7gYvabzjKMGQTCHHMHjW24vp04lXNj1hNpEVhlEhhl5bCkqo-9g.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41335/4133502.jpg?version=20260212011611",
                     },
                     {
                         title: "아이브",
-                        thumbnail: "https://i.namu.wiki/i/vdSXXfJ5DBz0Zsio_XLH7A6yNMaFEImAEExg_Zx-5P5j2SlweLtlpLVbJSyf-ir5XOZwrowhBZU6pObHxxJDuiaHxpbhs7gv-60DmP77iYz1tafEsi2yZXS9fSt223uNEifIkhXNLoM8y8SypHPd_Q.webp"
-                    }
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41130/4113098.jpg?version=20261027053440",
+                    },
                 ],
             },
         ],
@@ -254,7 +263,8 @@ const grandsSections: AboutSection[] = [
         entries: [
             {
                 title: "엔믹스: Blue Valentine",
-                thumbnail: "https://i.namu.wiki/i/kyXe6u74fSVbuSjNRiJovjDM5_4Aq50kzDMeffJiobuYjl5u23A47VcEKlR3C6h42RpzDkeVaoxOHHMG538l8oLfQmvGXpbxE1CuyolA8MR1-DdqBvRGOYaOYMzsyE2Q37Kx8x7D54x07CmAfdq1kw.webp",
+                thumbnail:
+                    "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739",
                 externalUrl: "https://youtu.be/EmeW6li6bbo?si=Tqh4eHj_wvOpkF-O",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
@@ -271,25 +281,30 @@ const grandsSections: AboutSection[] = [
                 ],
                 candidates: [
                     {
-                        title: "올데이프로젝트 - Famous",
-                        thumbnail: "https://i.namu.wiki/i/6qvvtqBTXqosR_sDZQaeohQTmrwqkia5JlPA-YS7yfLxW3hLy0lAbyU9zFyoHPSF7tR9LOkARDhPE7L1s1r_WBv_PNVX1uguwdVEY5pFgmdJHjFEp6SQZ1AIeh-RxvjSbX3bIZfwm7XcC81MPuqtWQ.webp"
+                        title: "올데이프로젝트: Famous",
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41214/4121434.jpg?version=20260306032521",
                     },
                     {
-                        title: "엔믹스 - 블루 발렌타인",
-                        thumbnail: "https://i.namu.wiki/i/kyXe6u74fSVbuSjNRiJovjDM5_4Aq50kzDMeffJiobuYjl5u23A47VcEKlR3C6h42RpzDkeVaoxOHHMG538l8oLfQmvGXpbxE1CuyolA8MR1-DdqBvRGOYaOYMzsyE2Q37Kx8x7D54x07CmAfdq1kw.webp"
+                        title: "엔믹스: 블루 발렌타인",
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739",
                     },
                     {
-                        title: "코르티스 - What You Want",
-                        thumbnail: "https://i.namu.wiki/i/lxjeSna8-q7k4EYkfxxVd3L-mFLCgZJkcx8s2NLwAmS5DPfNfIN3H2lONohEinCMqZ1s6Ef1GaUO3hMjVdtODRrTT023WuabOAUJcazl5d2hhOtnyIW1JcwpzPh3gDEyz9ucDau6fb3sT7c6MEDmvQ.webp"
+                        title: "코르티스: What You Want",
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41249/4124997.jpg?version=20250929000003",
                     },
                     {
-                        title: "아이브 - REBEL HEART",
-                        thumbnail: "https://i.namu.wiki/i/vdSXXfJ5DBz0Zsio_XLH7A6yNMaFEImAEExg_Zx-5P5j2SlweLtlpLVbJSyf-ir5XOZwrowhBZU6pObHxxJDuiaHxpbhs7gv-60DmP77iYz1tafEsi2yZXS9fSt223uNEifIkhXNLoM8y8SypHPd_Q.webp"
+                        title: "아이브: REBEL HEART",
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41130/4113098.jpg?version=20261027053440",
                     },
                     {
-                        title: "보이넥스트도어 - 오늘만 I LOVE YOU",
-                        thumbnail: "https://i.namu.wiki/i/mKKofbyRYvNfkOP2TIR6T4sm3LUp5Tt0WLB358CQt437BWR9uC3HE2WhC6SnmRYTvuVDkA0mVa_3cIzgOdJTZTwjnfhh56Fk05wdBMRg0msXq-WOwkpq5UElXUuixQ1bf8I5lQo8ImMCmPyivnQnCw.webp"
-                    }
+                        title: "보이넥스트도어: 오늘만 I LOVE YOU",
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41125/4112558.jpg?version=20250108011423",
+                    },
                 ],
             },
         ],
@@ -301,13 +316,14 @@ const grandsSections: AboutSection[] = [
         entries: [
             {
                 title: "엔믹스: Fe3O4 FORWARD",
-                thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH_ydFU4T6XWMd-T5jmP448opARnZyIs1StHEtcIoftigO7RH31deqC6aMdKrxXHzQBNXjgS4vk4Ugd7ZIhON1qsKLyAepGtIwrVZBKlzsWadmVyg3U_zzo6Dvov_Y20Q7cKw-u3IOgaZeBstkFDKHy0.webp",
+                thumbnail:
+                    "https://image.bugsm.co.kr/album/images/200/207092/20709260.jpg?version=20261029131020",
                 externalUrl: "https://youtu.be/DafpkGlehbY?si=VZfXPaPJScRxYTeX",
                 externalLabel: "YouTube에서 보기 →",
                 records: [
                     {
                         type: "내용",
-                        text: "이 EP는 타이틀과 수록곡의 경계가 사실상 무의미하게 느껴질 만큼 거의 모든 트랙이 같은 무게감으로 다가오는 앨범이다. 정규 1집이 엔믹스의 세계를 확장한 작품이었다면 이 EP는 그 세계 ",
+                        text: "이 EP는 타이틀과 수록곡의 경계가 사실상 무의미하게 느껴질 만큼 거의 모든 트랙이 같은 무게감으로 다가오는 앨범이다. 정규 1집이 엔믹스의 세계를 확장한 작품이었다면 이 EP는 그 세계가 처음으로 정착한 기록이다. 그동안 이어온 장르 전환과 보컬 중심의 MIXX POP은 이 앨범에 이르러 더 이상 설명이 필요없는 하나의 장르가 되었고 각기 다른 수록곡들은 하나의 방향으로 수렴하며 엔믹스다운 음악이 무엇인지 명확히 정의했다. 그리하여 나는 실험이 아닌 완성의 순간을 포착한 이 EP를 올해의 앨범으로 선정한다.",
                         tone: "blue",
                     },
                     {
@@ -319,29 +335,80 @@ const grandsSections: AboutSection[] = [
                 candidates: [
                     {
                         title: "코르티스: COLOR OUTSIDE THE LINES",
-                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWHzQa0a1mbxa9NmoiHvoN-Hs2rk3ShjaxzWcBRQNpzmZ72bkkszunXbKgH8HPtAdSNF-wK9tWZ50ytMyktvCDMzL_Ipi_KEPuGLQxSny5XX2aOdy5IZ8V2LIJpz9hOzvLxldLiRV8Gs9Qs0Qh6rOQbZY.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41249/4124997.jpg?version=20250929000003",
                     },
                     {
                         title: "엔믹스: Blue Valentine",
-                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWHxxs4-HZk-D95kKoslYTVQwn-fOMvUCFi-NZWIv4nSJ2xwN6dWNL02ayViyFLZUH6p8GROI9ijwi_pcwrU59ZY-E9OFa9oDSEKH8ttdNtb8A-3vDM5eX0Zo9JwUVnQcq4FaSEUL2wqNrSKTfUq_I8tg.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739",
                     },
                     {
                         title: "라이즈: ODYSSEY",
-                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH65uw3N1KH2Y7alJ5aIrQ7GNzI2qoCDkAmBlnGR66I0kA3UJfCmo-BxRwOT2_jnMbAZJPB0hzrz8yNQJ3Opo967t3u2Iq8tHUUzZwf4n7buIQJnAOSeK2B1XipzPhmjakXqveiTAzgWdl07wCyV4tfQ.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41186/4118686.jpg?version=20261027054435",
                     },
                     {
                         title: "엔믹스: Fe3O4 FORWARD",
-                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH_ydFU4T6XWMd-T5jmP448opARnZyIs1StHEtcIoftigO7RH31deqC6aMdKrxXHzQBNXjgS4vk4Ugd7ZIhON1qsKLyAepGtIwrVZBKlzsWadmVyg3U_zzo6Dvov_Y20Q7cKw-u3IOgaZeBstkFDKHy0.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/207092/20709260.jpg?version=20261029131020",
                     },
                     {
                         title: "제니: Ruby",
-                        thumbnail: "https://i.namu.wiki/i/U1k6Na5ZcbDYLk8Y8TfWH-_nj8TTc9gbwX0LHTtmsJ9td1ikQ1gdc_iJR4pg5bVNvNbbE5sfsFYj4vqxPJ1NVFUb9JBOdM_7DPhaYLL3zWZufJX_GG78mZQwA3SSMSyXT_Nq5_DuLo_ReM7lGfyPdm_n2KaX2-dZfrMeOWyNV2c.webp"
+                        thumbnail:
+                            "https://image.bugsm.co.kr/album/images/200/41159/4115971.jpg?version=20261027053947",
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: "intro4",
+        title: "2025 올해의 뮤비",
+        meta: ["여자", "4세대"],
+        entries: [
+            {
+                title: "키키: I DO ME",
+                thumbnail: "https://image.bugsm.co.kr/album/images/200/41150/4115087.jpg?version=20261027053755",
+                externalUrl: "https://youtu.be/hAEfi_SKTEU?si=4pMbhRoxwmP7Jf-T",
+                externalLabel: "YouTube에서 보기 →",
+                records: [
+                    {
+                        type: "내용",
+                        text: "모두가 아이돌 뮤직비디오를 화려한 CG나 복잡한 세계관에 치중할때 키키의 I DO ME는 자연 풍경 속에서 멤버들이 자유롭게 뛰노는 장면을 내세웠다. 그것도 신인의 첫 인사로 선보인 무려 선공개 뮤직 비디오라는 점에서 이 선택은 신선함을 넘어 파격에 가까웠다. 이러한 뮤직비디오는 재치 있는 가사와 신인답지 않은 음악색 귀가 편한 멜로디와 더해져 보고 듣는 내내 부담 없는 곡을 완성시켰다. 자연스러움 속에서 빛나는 독창성 그게 바로 I DO ME를 올해의 뮤직 비디오로 뽑은 이유다.",
+                        tone: "blue",
+                    },
+                    {
+                        type: "지난 수상",
+                        text: "에스파 - Armageddon",
+                        tone: "gray",
+                    },
+                ],
+                candidates: [
+                    {
+                        title: "제니: ZEN",
+                        thumbnail: "https://image.bugsm.co.kr/album/images/200/41159/4115971.jpg?version=20261027053947",
+                    },
+                    {
+                        title: "키키: I DO ME",
+                        thumbnail: "https://image.bugsm.co.kr/album/images/200/41150/4115087.jpg?version=20261027053755",
+                    },
+                    {
+                        title: "블랙핑크: 뛰어",
+                        thumbnail: "https://image.bugsm.co.kr/album/images/200/41229/4122947.jpg?version=20250712005750",
+                    },
+                    {
+                        title: "화사: Good Goodbye",
+                        thumbnail: "https://image.bugsm.co.kr/album/images/200/41305/4130508.jpg?version=20261027055217",
+                    },
+                    {
+                        title: "엔믹스: Blue Valentine",
+                        thumbnail: "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739",
                     }
                 ],
             },
         ],
     },
-
 ];
 
 export { mainAwards, grandAwards, aboutSections, grandsSections };
