@@ -1,0 +1,289 @@
+.make-page {
+    width: calc(100% - 64px);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 0 100px;
+    color: var(--page-text);
+    box-sizing: border-box;
+}
+
+.make-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.make-header>span {
+    color: var(--tc);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.make-header h1 {
+    margin: 12px 0;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.make-header p {
+    color: var(--tc);
+    font-size: 14px;
+}
+
+/* 연도 선택 */
+
+.make-year-list {
+    max-width: 760px;
+    margin: 0 auto;
+    border-top: 1px solid var(--line);
+}
+
+.make-year-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    min-height: 85px;
+    padding: 0 20px;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    background: transparent;
+    color: var(--page-text);
+    text-align: left;
+    cursor: pointer;
+}
+
+.make-year-item strong {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.make-year-item span:nth-child(2) {
+    flex: 1;
+    color: var(--tc);
+    font-size: 14px;
+}
+
+.make-arrow {
+    font-size: 24px;
+    transition: transform 0.2s;
+}
+
+.make-year-item:hover .make-arrow {
+    transform: translateX(6px);
+}
+
+/* 본상 / 대상 */
+
+.make-edit-section,
+.make-result-section {
+    margin-bottom: 65px;
+}
+
+.make-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.make-section-heading h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.make-section-heading span {
+    color: var(--tc);
+    font-size: 13px;
+}
+
+.make-edit-group,
+.make-result-group {
+    margin-top: 30px;
+}
+
+.make-edit-group h3,
+.make-result-group h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.make-meta {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 14px;
+    color: var(--tc);
+    font-size: 12px;
+}
+
+/* 수상곡 편집 */
+
+.make-entry {
+    display: grid;
+    grid-template-columns: minmax(250px, 0.8fr) minmax(300px, 1.2fr);
+    align-items: center;
+    gap: 30px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.make-entry-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.make-entry-info img {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.make-entry-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.make-entry-info strong {
+    font-size: 16px;
+}
+
+.make-entry-info span {
+    color: var(--tc);
+    font-size: 13px;
+}
+
+.make-entry-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.make-entry-input label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--tc);
+}
+
+.make-entry-input input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    box-sizing: border-box;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: var(--sn);
+    color: var(--page-text);
+    font: inherit;
+    outline: none;
+}
+
+.make-entry-input input:focus {
+    border-color: var(--nc);
+}
+
+/* 결과 */
+
+.make-result-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 17px 15px;
+    border-bottom: 1px solid var(--line);
+}
+
+.make-result-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.make-result-info strong {
+    font-size: 15px;
+}
+
+.make-result-info span {
+    color: var(--tc);
+    font-size: 12px;
+}
+
+.make-result-item p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* 하단 버튼 */
+
+.make-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 45px;
+}
+
+.make-button {
+    min-width: 150px;
+    height: 48px;
+    padding: 0 22px;
+    border: 1px solid var(--nc);
+    border-radius: 9px;
+    background: var(--nc);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.make-button.secondary {
+    border-color: var(--line);
+    background: transparent;
+    color: var(--page-text);
+}
+
+@media (max-width: 700px) {
+    .make-page {
+        width: calc(100% - 32px);
+        padding-top: 35px;
+    }
+
+    .make-header h1 {
+        font-size: 25px;
+    }
+
+    .make-entry {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .make-entry-info img {
+        width: 54px;
+        height: 54px;
+    }
+
+    .make-result-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .make-result-item p {
+        text-align: left;
+    }
+
+    .make-actions {
+        flex-direction: column;
+    }
+
+    .make-button {
+        width: 100%;
+    }
+}
