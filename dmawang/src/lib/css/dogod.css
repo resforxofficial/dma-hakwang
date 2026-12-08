@@ -160,6 +160,7 @@
 }
 
 .make-entry-input {
+    position: relative;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -249,6 +250,138 @@
     color: var(--page-text);
 }
 
+/* 곡 검색 결과 */
+
+.make-search-results {
+    width: 100%;
+    max-height: 360px;
+    overflow-y: auto;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--sn);
+}
+
+.make-search-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    background: transparent;
+    color: var(--page-text);
+    text-align: left;
+    cursor: pointer;
+}
+
+.make-search-item:hover {
+    background: rgba(128, 128, 128, 0.08);
+}
+
+.make-search-item img,
+.make-no-thumbnail {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 7px;
+    object-fit: cover;
+}
+
+.make-no-thumbnail {
+    display: grid;
+    place-items: center;
+    background: var(--sn);
+}
+
+.make-search-info,
+.make-selected-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.make-search-info strong,
+.make-selected-info strong {
+    font-size: 14px;
+}
+
+.make-search-info span,
+.make-selected-info span {
+    color: var(--tc);
+    font-size: 12px;
+}
+
+.make-search-info small,
+.make-selected-info small {
+    color: var(--tc);
+    font-size: 11px;
+}
+
+.make-search-rank {
+    color: var(--tc);
+    font-size: 12px;
+}
+
+/* 선택한 곡 */
+
+.make-selected-song,
+.make-result-selected {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--sn);
+}
+
+.make-selected-song img,
+.make-result-selected img {
+    width: 58px;
+    height: 58px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.make-selected-info,
+.make-result-selected div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.make-selected-song button {
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--page-text);
+    cursor: pointer;
+}
+
+.make-no-results {
+    padding: 16px;
+    margin: 0;
+    color: var(--tc);
+    font-size: 13px;
+    text-align: center;
+}
+
+/* 결과 미리보기 */
+
+.make-result-selected strong {
+    font-size: 14px;
+}
+
+.make-result-selected span {
+    color: var(--tc);
+    font-size: 12px;
+}
+
 @media (max-width: 700px) {
     .make-page {
         width: calc(100% - 32px);
@@ -285,5 +418,13 @@
 
     .make-button {
         width: 100%;
+    }
+
+    .make-selected-song {
+        flex-wrap: wrap;
+    }
+
+    .make-selected-song button {
+        margin-left: auto;
     }
 }

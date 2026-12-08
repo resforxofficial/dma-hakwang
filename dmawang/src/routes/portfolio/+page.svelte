@@ -1,19 +1,27 @@
 <script lang="ts">
-  import type { AboutSection, AboutEntry } from "#lib/index.ts";
+  import type { AboutSection } from "#lib/index.ts";
   import { aboutSections, grandsSections } from "#lib/data.ts";
+  import { twofourSection } from "#lib/dtwo.ts";
+  import { grandTwoFour } from "#lib/dthree.ts";
   import "#lib/css/dogod.css";
+  import pret from "#lib/songs/pret.json";
 
   type YearData = {
     main: AboutSection[];
     grand: AboutSection[];
+  };
+  type CatalogSong = (typeof pret.songs)[number];
+  const songCatalogByYear: Record<string, CatalogSong[]> = {
+    "2024": pret.songs,
+    "2025": pret.songs,
   };
 
   // 연도별 데이터 연결
   // 현재 mainSections / grandsSections는 2025년 데이터로 임시 연결
   const yearData: Record<string, YearData> = {
     "2024": {
-      main: [],
-      grand: [],
+      main: grandTwoFour,
+      grand: twofourSection,
     },
     "2025": {
       main: aboutSections,
@@ -25,9 +33,8 @@
 
   let selectedYear = $state<string | null>(null);
   let showResult = $state(false);
-
-  let draftSongs = $state<Record<string, string>>({});
-
+  let selectedSongs = $state<Record<string, CatalogSong | null>>({});
+  let searchQueries = $state<Record<string, string>>({});
   let currentData = $derived(selectedYear ? yearData[selectedYear] : null);
 
   let groupList = $derived(
@@ -52,56 +59,53 @@
     return `${group}-${sectionId}-${index}`;
   }
 
-  // 기존 수상곡 기본값 가져오기
-  function getInitialSong(entry: AboutEntry) {
-    const record = entry.records.find((item) =>
-      /수상곡|곡|노래/i.test(item.type),
-    );
-
-    return record?.text ?? "";
+  function normalizeText(value: string) {
+    return value.toLowerCase().replace(/[\s\p{P}\p{S}]/gu, "");
   }
 
-  // 초안 초기화
-  function createDraft(data: YearData) {
-    const result: Record<string, string> = {};
+  function getSongResults(query: string) {
+    if (!selectedYear || !query.trim()) return [];
 
-    const groups = [
-      ["grand", data.grand],
-      ["main", data.main],
-    ] as const;
+    const songs = songCatalogByYear[selectedYear] ?? [];
+    const keyword = normalizeText(query);
 
-    for (const [group, sections] of groups) {
-      sections.forEach((section) => {
-        section.entries.forEach((entry, index) => {
-          const key = getEntryKey(group, section.id, index);
-          result[key] = getInitialSong(entry);
-        });
-      });
-    }
+    return songs
+      .filter((song) => {
+        const fields = [
+          song.title,
+          song.artist,
+          song.album ?? "",
+          ...song.aliases,
+        ];
 
-    return result;
+        return fields.some((field) => normalizeText(field).includes(keyword));
+      })
+      .slice(0, 8);
   }
 
-  // 연도 선택
+  function selectSong(key: string, song: CatalogSong) {
+    selectedSongs[key] = song;
+    searchQueries[key] = "";
+  }
+
   function selectYear(year: string) {
     selectedYear = year;
     showResult = false;
-    draftSongs = createDraft(yearData[year]);
+    selectedSongs = {};
+    searchQueries = {};
   }
 
-  // 초기화
   function resetDraft() {
-    if (!selectedYear) return;
-
-    draftSongs = createDraft(yearData[selectedYear]);
+    selectedSongs = {};
+    searchQueries = {};
     showResult = false;
   }
 
-  // 연도 선택 화면으로 돌아가기
   function backToYears() {
     selectedYear = null;
     showResult = false;
-    draftSongs = {};
+    selectedSongs = {};
+    searchQueries = {};
   }
 </script>
 
@@ -157,9 +161,22 @@
                   {/if}
                 </div>
 
-                <p>
-                  {draftSongs[key] || "선택된 곡이 없습니다."}
-                </p>
+                {#if selectedSongs[key]}
+                  {@const song = selectedSongs[key]}
+
+                  <div class="make-result-selected">
+                    {#if song.thumbnail}
+                      <img src={song.thumbnail} alt="" />
+                    {/if}
+
+                    <div>
+                      <strong>{song.title}</strong>
+                      <span>{song.artist}</span>
+                    </div>
+                  </div>
+                {:else}
+                  <p>선택된 곡이 없습니다.</p>
+                {/if}
               </article>
             {/each}
           </div>
@@ -231,12 +248,78 @@
                 <div class="make-entry-input">
                   <label for={key}>나의 수상곡</label>
 
-                  <input
-                    id={key}
-                    type="text"
-                    bind:value={draftSongs[key]}
-                    placeholder="곡 제목 또는 아티스트를 입력하세요."
-                  />
+                  {#if selectedSongs[key]}
+                    {@const song = selectedSongs[key]}
+
+                    <div class="make-selected-song">
+                      {#if song.thumbnail}
+                        <img src={song.thumbnail} alt="" />
+                      {/if}
+
+                      <div class="make-selected-info">
+                        <strong>{song.title}</strong>
+                        <span>{song.artist}</span>
+                        <small>{song.album ?? "앨범 정보 없음"}</small>
+                      </div>
+
+                      <button
+                        type="button"
+                        onclick={() => {
+                          selectedSongs[key] = null;
+                          searchQueries[key] = "";
+                        }}
+                      >
+                        변경
+                      </button>
+                    </div>
+                  {:else}
+                    <input
+                      id={key}
+                      type="text"
+                      value={searchQueries[key] ?? ""}
+                      oninput={(event) => {
+                        searchQueries[key] = event.currentTarget.value;
+                      }}
+                      placeholder="곡 제목 또는 아티스트 검색..."
+                      autocomplete="off"
+                    />
+
+                    {#if searchQueries[key]?.trim()}
+                      {@const results = getSongResults(searchQueries[key])}
+
+                      <div class="make-search-results">
+                        {#if results.length > 0}
+                          {#each results as song (song.id)}
+                            <button
+                              type="button"
+                              class="make-search-item"
+                              onclick={() => selectSong(key, song)}
+                            >
+                              {#if song.thumbnail}
+                                <img src={song.thumbnail} alt="" />
+                              {:else}
+                                <div class="make-no-thumbnail">♪</div>
+                              {/if}
+
+                              <div class="make-search-info">
+                                <strong>{song.title}</strong>
+                                <span>{song.artist}</span>
+                                <small>
+                                  {song.album ?? "앨범 정보 없음"}
+                                </small>
+                              </div>
+
+                              <span class="make-search-rank">
+                                {song.rank}위
+                              </span>
+                            </button>
+                          {/each}
+                        {:else}
+                          <p class="make-no-results">검색 결과가 없습니다.</p>
+                        {/if}
+                      </div>
+                    {/if}
+                  {/if}
                 </div>
               </article>
             {/each}
