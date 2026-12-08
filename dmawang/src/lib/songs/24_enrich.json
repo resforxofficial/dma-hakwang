@@ -1,0 +1,1247 @@
+{
+  "year": 2024,
+  "chartName": "Circle Digital Chart",
+  "scope": "Top 50 songs",
+  "source": {
+    "publisher": "Circle Chart",
+    "secondaryReference": "Soompi, Circle Chart Reveals Year-End Album And Digital Charts For 2024",
+    "secondaryReferenceUrl": "https://www.soompi.com/article/1715673wpp/circle-chart-reveals-year-end-album-and-digital-charts-for-2024",
+    "officialChartUrl": "https://circlechart.kr/page_chart/onoff.circle?hitYear=2024&nationGbn=T&serviceGbn=ALL&targetTime=2024&termGbn=year&yearTime=3",
+    "note": "Starter dataset: Top 50 digital-chart entries published by Soompi from Circle Chart's 2024 year-end chart. Project labels and aliases are normalized; verify spellings before public release."
+  },
+  "songs": [
+    {
+      "id": "circle-2024-001",
+      "title": "Supernova",
+      "titleAliases": [],
+      "artists": [
+        "aespa"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 1,
+        "score": 589763835
+      },
+      "metadata": {
+        "album": "Armageddon - The 1st Album",
+        "releaseDate": "2024-05-13",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/7e/e0/507ee09f-ccfd-1e3c-af90-ca5e92b1221b/00888735949869_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/supernova/1773694541?i=1773694544&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-002",
+      "title": "첫 만남은 계획대로 되지 않아",
+      "titleAliases": [
+        "plot twist"
+      ],
+      "artists": [
+        "TWS"
+      ],
+      "artistAliases": [
+        "투어스"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 2,
+        "score": 555194559
+      },
+      "metadata": {
+        "album": "Sparkling Blue",
+        "releaseDate": "2024-01-22",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/bb/d4/17bbd45f-fee7-a9dd-ff01-e7b174cc1462/196922759543_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/plot-twist/1723932647?i=1723932648&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-003",
+      "title": "한 페이지가 될 수 있게",
+      "titleAliases": [
+        "Time of Our Life"
+      ],
+      "artists": [
+        "DAY6"
+      ],
+      "artistAliases": [
+        "데이식스"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 3,
+        "score": 551512474
+      },
+      "metadata": {
+        "album": "The Book of Us : Gravity - EP",
+        "releaseDate": "2019-07-15",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/51/b4/7c51b4a5-a049-ed9c-126f-2eac310060d1/738676857337_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/time-of-our-life/1689325535?i=1689325541&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-004",
+      "title": "나는 아픈 건 딱 질색이니까",
+      "titleAliases": [
+        "Fate"
+      ],
+      "artists": [
+        "(여자)아이들"
+      ],
+      "artistAliases": [
+        "(G)I-DLE",
+        "i-dle"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 4,
+        "score": 538593834
+      },
+      "metadata": {
+        "album": "2",
+        "releaseDate": "2024-01-29",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/34/27/5234273c-5585-261b-4fc5-b10cfd9bbd71/8804775368240.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/fate/1801725556?i=1801725670&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-005",
+      "title": "Love wins all",
+      "titleAliases": [],
+      "artists": [
+        "아이유"
+      ],
+      "artistAliases": [
+        "IU"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 5,
+        "score": 507882111
+      },
+      "metadata": {
+        "album": "Love wins all - Single",
+        "releaseDate": "2024-01-24",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/56/1e/e3561eb5-de12-790d-569b-53fa22e6b491/cover_KM0019422_1.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/love-wins-all/1726888401?i=1726888402&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-006",
+      "title": "Magnetic",
+      "titleAliases": [],
+      "artists": [
+        "ILLIT"
+      ],
+      "artistAliases": [
+        "아일릿"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 6,
+        "score": 506002513
+      },
+      "metadata": {
+        "album": "SUPER REAL ME - EP",
+        "releaseDate": "2024-03-25",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3e/49/1e/3e491e43-4961-21ab-2abe-37fb1c0feb40/196922879227_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/magnetic/1734500886?i=1734500896&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-007",
+      "title": "예뻤어",
+      "titleAliases": [
+        "You Were Beautiful"
+      ],
+      "artists": [
+        "DAY6"
+      ],
+      "artistAliases": [
+        "데이식스"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 7,
+        "score": 481571027
+      },
+      "metadata": {
+        "album": "SUNRISE",
+        "releaseDate": "2017-02-06",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/56/7c/bc567cda-5ed2-635a-56a4-f088c773624b/738676856729_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/you-were-beautiful/1689328375?i=1689329128&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-008",
+      "title": "비의 랩소디",
+      "titleAliases": [
+        "Rhapsody of Sadness"
+      ],
+      "artists": [
+        "임재현"
+      ],
+      "artistAliases": [
+        "Lim Jae Hyun",
+        "Jaehyun Lim"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 8,
+        "score": 464812902
+      },
+      "metadata": {
+        "album": "Rhapsody of Sadness - Single",
+        "releaseDate": "2023-12-03",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/96/d4/64/96d46475-11b6-ffbb-37ba-817d3a81ed7c/888272126815.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/rhapsody-of-sadness/1718842569?i=1718842570&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-009",
+      "title": "How Sweet",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 9,
+        "score": 455708834
+      },
+      "metadata": {
+        "album": "How Sweet - EP",
+        "releaseDate": "2024-05-24",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/68/ca/bf68ca64-4acd-543f-bc78-455f11f06105/196922889738_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/how-sweet/1744448415?i=1744448416&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-010",
+      "title": "To. X",
+      "titleAliases": [],
+      "artists": [
+        "태연"
+      ],
+      "artistAliases": [
+        "Taeyeon",
+        "Girls' Generation"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 10,
+        "score": 450527727
+      },
+      "metadata": {
+        "album": "To. X - The 5th Mini Album - EP",
+        "releaseDate": "2023-11-27",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/1b/47/c71b47c7-4ea1-4eb9-8825-cbe87f68b6fd/cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/to-x/1717568641?i=1717568642&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-011",
+      "title": "고민중독",
+      "titleAliases": [
+        "T.B.H"
+      ],
+      "artists": [
+        "QWER"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 11,
+        "score": 443482275
+      },
+      "metadata": {
+        "album": "1st Mini Album 'MANITO'",
+        "releaseDate": "2024-04-01",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/54/38/75543853-92c7-064c-fe26-2cbf5eecc6d8/cover_KM0019655_1.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/t-b-h/1737366584?i=1737366585&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-012",
+      "title": "밤양갱",
+      "titleAliases": [
+        "Bam Yang Gang"
+      ],
+      "artists": [
+        "비비"
+      ],
+      "artistAliases": [
+        "BIBI"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 12,
+        "score": 435273330
+      },
+      "metadata": {
+        "album": "Bam Yang Gang - Single",
+        "releaseDate": "2024-02-13",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/31/d6/ba31d644-bb34-1e4c-5600-c403b83159ef/cover_KM0019491_1.png/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/bam-yang-gang/1729547610?i=1729547611&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-013",
+      "title": "에피소드",
+      "titleAliases": [
+        "Episode"
+      ],
+      "artists": [
+        "이무진"
+      ],
+      "artistAliases": [
+        "Lee Mujin"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 13,
+        "score": 432408973
+      },
+      "metadata": {
+        "album": "Episode - Single",
+        "releaseDate": "2023-12-13",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/9b/d3/e49bd30b-fbfb-71b1-d0aa-872aa6a0a278/8804775309342_cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/episode/1786321554?i=1786321555&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-014",
+      "title": "천상연",
+      "titleAliases": [
+        "Heavenly Fate"
+      ],
+      "artists": [
+        "이창섭"
+      ],
+      "artistAliases": [
+        "Changsub",
+        "BTOB"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 14,
+        "score": 422009471
+      },
+      "metadata": {
+        "album": "Heavenly fate (Original Soundtrack from the Webtoon A Not So Fairy Tale) - Single",
+        "releaseDate": "2024-02-21",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/17/b8/d7/17b8d742-378f-9735-3e1b-d7c4ee0f1d80/X_LEE_CHANGSUB.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/heavenly-fate/1731682479?i=1731682480&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-015",
+      "title": "소나기",
+      "titleAliases": [
+        "Sudden Shower"
+      ],
+      "artists": [
+        "ECLIPSE"
+      ],
+      "artistAliases": [
+        "이클립스"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 15,
+        "score": 419555406
+      },
+      "metadata": {
+        "album": "Lovely Runner, Pt. 1 (Original Soundtrack)",
+        "releaseDate": "2024-04-08",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/84/09/418409b3-7485-6cc0-9533-584fb0eecfaf/888272132571_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/sudden-shower/1739750620?i=1739750624&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-016",
+      "title": "그대만 있다면",
+      "titleAliases": [
+        "If I have you only (My love)"
+      ],
+      "artists": [
+        "너드커넥션"
+      ],
+      "artistAliases": [
+        "Nerd Connection"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 16,
+        "score": 412941412
+      },
+      "metadata": {
+        "album": "If I have you only (My love) - Single",
+        "releaseDate": "2023-08-15",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/39/f0/6639f07c-9350-c249-6558-72e4c88ce7fe/cover_KM0018050_1.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/if-i-have-you-only-my-love/1702792481?i=1702792482&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-017",
+      "title": "Welcome to the Show",
+      "titleAliases": [],
+      "artists": [
+        "DAY6"
+      ],
+      "artistAliases": [
+        "데이식스"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 17,
+        "score": 404739435
+      },
+      "metadata": {
+        "album": "Fourever",
+        "releaseDate": "2024-03-18",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/e8/6e/9ee86ed8-4dcf-ac99-e49a-95fb2151b4ac/8809928951515_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/welcome-to-the-show/1732319005?i=1732319011&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-018",
+      "title": "헤어지자 말해요",
+      "titleAliases": [
+        "Let's Say Goodbye"
+      ],
+      "artists": [
+        "박재정"
+      ],
+      "artistAliases": [
+        "Parc Jae Jung"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 18,
+        "score": 378201674
+      },
+      "metadata": {
+        "album": "Alone",
+        "releaseDate": "2023-04-20",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/25/95/342595be-cacf-4fce-490d-caf04297d536/5054197658457.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/lets-say-goodbye/1683043397?i=1683043399&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-019",
+      "title": "SPOT!",
+      "titleAliases": [
+        "SPOT! (feat. JENNIE)"
+      ],
+      "artists": [
+        "지코",
+        "제니"
+      ],
+      "artistAliases": [
+        "ZICO",
+        "JENNIE"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 19,
+        "score": 377075925
+      },
+      "metadata": {
+        "album": "SPOT! (feat. JENNIE) - Single",
+        "releaseDate": "2024-04-26",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/2c/9c/2e2c9cb1-7352-867a-013c-9c885a9f7f4e/196922944741_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/spot-feat-jennie/1742019065?i=1742019076&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-020",
+      "title": "Drama",
+      "titleAliases": [],
+      "artists": [
+        "aespa"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 20,
+        "score": 373627032
+      },
+      "metadata": {
+        "album": "Drama - The 4th Mini Album",
+        "releaseDate": "2023-11-10",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/f0/5c/f7f05ce4-e5a4-900d-e087-1dd9668b2b34/888735945939.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/drama/1715939930?i=1715939931&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-021",
+      "title": "Perfect Night",
+      "titleAliases": [],
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "artistAliases": [
+        "르세라핌"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 21,
+        "score": 367272189
+      },
+      "metadata": {
+        "album": "Perfect Night - Single",
+        "releaseDate": "2023-10-27",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/cd/40/a0cd4013-89cf-0554-0aa5-1ac5a0bb3db1/196922680779_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/perfect-night/1712730735?i=1712731159&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-022",
+      "title": "Hype Boy",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 22,
+        "score": 358894979
+      },
+      "metadata": {
+        "album": "NewJeans 1st EP 'New Jeans'",
+        "releaseDate": "2022-08-01",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/64/34/4e64344b-3ac6-c503-2c41-257a15401416/192641873096_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/hype-boy/1635469682?i=1635469851&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-023",
+      "title": "인사",
+      "titleAliases": [
+        "A Letter"
+      ],
+      "artists": [
+        "범진"
+      ],
+      "artistAliases": [
+        "BUMJIN"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 23,
+        "score": 354697503
+      },
+      "metadata": {
+        "album": "A Letter - Single",
+        "releaseDate": "2021-12-24",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/04/6c/a3/046ca30f-94e8-bbae-def8-e087a323fa6d/8809856740601.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/a-letter/1601565170?i=1601565174&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-024",
+      "title": "해야",
+      "titleAliases": [
+        "HEYA"
+      ],
+      "artists": [
+        "IVE"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 24,
+        "score": 353378455
+      },
+      "metadata": {
+        "album": "IVE SWITCH - EP",
+        "releaseDate": "2024-04-29",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/6d/b4/336db418-00ea-9570-1aa5-2541c07e582e/198391557965.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/heya/1741070979?i=1741071167&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-025",
+      "title": "APT.",
+      "titleAliases": [],
+      "artists": [
+        "ROSÉ",
+        "Bruno Mars"
+      ],
+      "artistAliases": [
+        "로제"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 25,
+        "score": 343476235
+      },
+      "metadata": {
+        "album": "APT. - Single",
+        "releaseDate": "2024-10-17",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/1a/7d/2d1a7d91-587e-0ceb-d434-327bd66d9e86/075679628312.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/apt/1773452219?i=1773452221&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-026",
+      "title": "I AM",
+      "titleAliases": [],
+      "artists": [
+        "IVE"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 26,
+        "score": 342745114
+      },
+      "metadata": {
+        "album": "I've IVE",
+        "releaseDate": "2023-04-10",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/23/b7/3a23b7f4-0b43-df9d-b7e4-14f992443324/197188335663.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/i-am/1680047093?i=1680047366&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-027",
+      "title": "Love 119",
+      "titleAliases": [],
+      "artists": [
+        "RIIZE"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 27,
+        "score": 329502299
+      },
+      "metadata": {
+        "album": "Love 119 - Single",
+        "releaseDate": "2024-01-05",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/75/ac/40/75ac4000-8db6-fa1d-e825-f5799959fc5a/196871708128.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/love-119/1721420398?i=1721420402&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-028",
+      "title": "미안해 미워해 사랑해",
+      "titleAliases": [
+        "Love You With All My Heart"
+      ],
+      "artists": [
+        "크러쉬"
+      ],
+      "artistAliases": [
+        "Crush"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 28,
+        "score": 329418217
+      },
+      "metadata": {
+        "album": "Queen of Tears (Original Television Soundtrack) Special",
+        "releaseDate": "2024-03-24",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/bb/d5/d4bbd5de-80d8-8a1d-4489-39aa31ab8b0c/191953349329.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/love-you-with-all-my-heart/1743399678?i=1743399684&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-029",
+      "title": "Armageddon",
+      "titleAliases": [],
+      "artists": [
+        "aespa"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 29,
+        "score": 323236338
+      },
+      "metadata": {
+        "album": "Armageddon - The 1st Album",
+        "releaseDate": "2024-05-27",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/7e/e0/507ee09f-ccfd-1e3c-af90-ca5e92b1221b/00888735949869_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/armageddon/1773694541?i=1773694547&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-030",
+      "title": "Small girl",
+      "titleAliases": [
+        "Small girl (feat. D.O.)"
+      ],
+      "artists": [
+        "이영지",
+        "도경수"
+      ],
+      "artistAliases": [
+        "Lee Young Ji",
+        "Doh Kyung Soo",
+        "D.O."
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 30,
+        "score": 322799282
+      },
+      "metadata": {
+        "album": "16 fantasy - EP",
+        "releaseDate": "2024-06-21",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/89/e5/5a89e53e-ed04-7287-028a-dac871fc7009/8804775305474.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/small-girl-feat-d-o/6791534143?i=6791534453&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-031",
+      "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+      "titleAliases": [
+        "How can I love the heartbreak, you're the one I love"
+      ],
+      "artists": [
+        "AKMU"
+      ],
+      "artistAliases": [
+        "악뮤"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 31,
+        "score": 321975254
+      },
+      "metadata": {
+        "album": "SAILING",
+        "releaseDate": "2019-09-25",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/a2/80/e4a28015-490b-255a-ff26-aadd6257cfa1/AKMU_DS.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/how-can-i-love-the-heartbreak-youre-the-one-i-love/1480802547?i=1480802550&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-032",
+      "title": "Ditto",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 32,
+        "score": 321262052
+      },
+      "metadata": {
+        "album": "Ditto - Single",
+        "releaseDate": "2022-12-19",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f6/29/42/f629426e-92fe-535c-cbe4-76e70850819b/196922287107_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/ditto/1657231957?i=1657231962&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-033",
+      "title": "Bubble Gum",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 33,
+        "score": 320073832
+      },
+      "metadata": {
+        "album": "How Sweet - EP",
+        "releaseDate": "2024-05-24",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/68/ca/bf68ca64-4acd-543f-bc78-455f11f06105/196922889738_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/bubble-gum/1744448415?i=1744448549&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-034",
+      "title": "ETA",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 34,
+        "score": 318974539
+      },
+      "metadata": {
+        "album": "NewJeans 2nd EP 'Get Up'",
+        "releaseDate": "2023-07-21",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/4b/7e/d34b7e1e-af3b-43b6-2949-7a8c652a1bc9/196922462726_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/eta/1695951888?i=1695951900&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-035",
+      "title": "너의 모든 순간",
+      "titleAliases": [
+        "Every Moment of You"
+      ],
+      "artists": [
+        "성시경"
+      ],
+      "artistAliases": [
+        "Sung Si Kyung"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 35,
+        "score": 311042621
+      },
+      "metadata": {
+        "album": "My Love From the Star (Original Soundtrack)",
+        "releaseDate": "2013-01-12",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/58/c7/9058c743-c3db-82ab-956e-1f3c21d5b6b8/191953489537.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/every-moment-of-you/1859800975?i=1859800985&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-036",
+      "title": "HAPPY",
+      "titleAliases": [],
+      "artists": [
+        "DAY6"
+      ],
+      "artistAliases": [
+        "데이식스"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 36,
+        "score": 309058242
+      },
+      "metadata": {
+        "album": null,
+        "releaseDate": null,
+        "artworkUrl": null,
+        "appleMusicUrl": null,
+        "status": "review"
+      }
+    },
+    {
+      "id": "circle-2024-037",
+      "title": "Super Shy",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 37,
+        "score": 299750980
+      },
+      "metadata": {
+        "album": "NewJeans 'Super Shy' - Single",
+        "releaseDate": "2023-07-07",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/e5/e2/63e5e2e4-829b-924d-a1dc-8058a1d69bd4/196922462702_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/super-shy/1692686264?i=1692686518&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-038",
+      "title": "사랑은 늘 도망가",
+      "titleAliases": [
+        "Love Always Runs Away"
+      ],
+      "artists": [
+        "임영웅"
+      ],
+      "artistAliases": [
+        "Lim Young Woong"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 38,
+        "score": 288944046
+      },
+      "metadata": {
+        "album": null,
+        "releaseDate": null,
+        "artworkUrl": null,
+        "appleMusicUrl": null,
+        "status": "review"
+      }
+    },
+    {
+      "id": "circle-2024-039",
+      "title": "EASY",
+      "titleAliases": [],
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "artistAliases": [
+        "르세라핌"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 39,
+        "score": 285979958
+      },
+      "metadata": {
+        "album": "EASY - EP",
+        "releaseDate": "2024-02-19",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/0f/fd/220ffdbf-152c-5b65-d5af-01256c1328c2/196922796531_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/easy/1728928730?i=1728928754&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-040",
+      "title": "Seven",
+      "titleAliases": [
+        "Seven (feat. Latto)"
+      ],
+      "artists": [
+        "정국",
+        "Latto"
+      ],
+      "artistAliases": [
+        "Jungkook",
+        "BTS"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 40,
+        "score": 281837990
+      },
+      "metadata": {
+        "album": "Seven (Alesso Remix) - EP",
+        "releaseDate": "2023-07-14",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/7d/d2/f87dd27c-ef0c-7aef-3e17-f733d7b82c0a/196922597909_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/seven/1703097178?i=1703097180&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-041",
+      "title": "Supernatural",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 41,
+        "score": 279067141
+      },
+      "metadata": {
+        "album": "Supernatural - Single",
+        "releaseDate": "2024-06-21",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/ce/d6/abced6f6-2b90-c230-eb4b-e146734a3a22/196922907821_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/supernatural/1750576829?i=1750576834&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-042",
+      "title": "주저하는 연인들을 위해",
+      "titleAliases": [
+        "for lovers who hesitate"
+      ],
+      "artists": [
+        "잔나비"
+      ],
+      "artistAliases": [
+        "Jannabi"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 42,
+        "score": 272717061
+      },
+      "metadata": {
+        "album": "Legend",
+        "releaseDate": "2019-03-13",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/a9/b2/fca9b2d4-b1ed-92e8-2e5f-1838d77cbce7/cover-_NEW.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/for-lovers-who-hesitate/1456102975?i=1456103133&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-043",
+      "title": "사건의 지평선",
+      "titleAliases": [
+        "Event Horizon"
+      ],
+      "artists": [
+        "윤하"
+      ],
+      "artistAliases": [
+        "Younha"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 43,
+        "score": 265219032
+      },
+      "metadata": {
+        "album": "YOUNHA 6th Album Repackage 'END THEORY : Final Edition'",
+        "releaseDate": "2022-03-30",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/cd/c8/43cdc862-d91b-de64-9d21-e6f6a16fbf61/cover_KM0014976_1.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/event-horizon/1616649347?i=1616649362&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-044",
+      "title": "Attention",
+      "titleAliases": [],
+      "artists": [
+        "NewJeans"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 44,
+        "score": 261379620
+      },
+      "metadata": {
+        "album": "NewJeans 1st EP 'New Jeans'",
+        "releaseDate": "2022-08-01",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/64/34/4e64344b-3ac6-c503-2c41-257a15401416/192641873096_Cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/attention/1635469682?i=1635469694&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-045",
+      "title": "MANIAC",
+      "titleAliases": [],
+      "artists": [
+        "VIVIZ"
+      ],
+      "artistAliases": [
+        "비비지"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 45,
+        "score": 261322836
+      },
+      "metadata": {
+        "album": "The 4th Mini Album 'VERSUS' - EP",
+        "releaseDate": "2023-11-02",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/5a/20/425a2026-a87d-7e6a-26d9-4159de176762/8804775284434_cover.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/maniac/1785776928?i=1785777139&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-046",
+      "title": "Get A Guitar",
+      "titleAliases": [],
+      "artists": [
+        "RIIZE"
+      ],
+      "artistAliases": [],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 46,
+        "score": 255703421
+      },
+      "metadata": {
+        "album": "Get A Guitar - Single",
+        "releaseDate": "2023-09-04",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/06/8a/00068a27-d5f9-f7a3-c593-d564a8c0e709/888735944703.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/get-a-guitar/1715939305?i=1715939316&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-047",
+      "title": "사막에서 꽃을 피우듯",
+      "titleAliases": [
+        "Flower in the Desert"
+      ],
+      "artists": [
+        "우디"
+      ],
+      "artistAliases": [
+        "Woody"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 47,
+        "score": 254096556
+      },
+      "metadata": {
+        "album": "Flower in the Desert - Single",
+        "releaseDate": "2023-07-14",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/cc/4e/b9cc4ef9-50ab-7f27-b5c9-7770617df7c0/01..jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/flower-in-the-desert/1696860540?i=1696860542&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-048",
+      "title": "슬픈 초대장",
+      "titleAliases": [
+        "Sad Invitation"
+      ],
+      "artists": [
+        "순순희(지환)"
+      ],
+      "artistAliases": [
+        "SoonSoonHee",
+        "Jihwan"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 48,
+        "score": 253421484
+      },
+      "metadata": {
+        "album": null,
+        "releaseDate": null,
+        "artworkUrl": null,
+        "appleMusicUrl": null,
+        "status": "review"
+      }
+    },
+    {
+      "id": "circle-2024-049",
+      "title": "Love Lee",
+      "titleAliases": [],
+      "artists": [
+        "AKMU"
+      ],
+      "artistAliases": [
+        "악뮤"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 49,
+        "score": 251093277
+      },
+      "metadata": {
+        "album": "Love Lee - Single",
+        "releaseDate": "2023-08-21",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7f/ca/13/7fca1315-9134-7937-b159-367bbed08dfa/AKMU_LoveLee_Cover_4000x4000.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/love-lee/1702810041?i=1702810042&uo=4",
+        "status": "matched"
+      }
+    },
+    {
+      "id": "circle-2024-050",
+      "title": "모든 날, 모든 순간",
+      "titleAliases": [
+        "Every day, Every Moment"
+      ],
+      "artists": [
+        "폴킴"
+      ],
+      "artistAliases": [
+        "Paul Kim"
+      ],
+      "chartYear": 2024,
+      "chart": {
+        "source": "Circle Digital Chart",
+        "rank": 50,
+        "score": 249597989
+      },
+      "metadata": {
+        "album": "Should We Kiss First? (Original Television Soundtrack)",
+        "releaseDate": "2018-03-20",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8e/e2/21/8ee22162-80bc-99ce-8987-04d58f6a4028/OST7_A.jpg/600x600bb.jpg",
+        "appleMusicUrl": "https://music.apple.com/us/album/every-day-every-moment/1377465148?i=1377465160&uo=4",
+        "status": "matched"
+      }
+    }
+  ]
+}
