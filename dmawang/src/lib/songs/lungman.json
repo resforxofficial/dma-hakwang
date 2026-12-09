@@ -1,0 +1,106 @@
+{
+    "year": 2025,
+    "totalVotes": 7990,
+    "graph": [
+        {
+            "id": "blue-valentine",
+            "rank": 1,
+            "title": "Blue Valentine",
+            "artist": "NMIXX",
+            "votes": 420
+        },
+        {
+            "id": "golden",
+            "rank": 2,
+            "title": "Golden",
+            "artist": "HUNTR/X",
+            "votes": 306
+        },
+        {
+            "id": "famous",
+            "rank": 3,
+            "title": "FAMOUS",
+            "artist": "ALLDAY PROJECT",
+            "votes": 282
+        },
+        {
+            "id": "spinnin-on-it",
+            "rank": 4,
+            "title": "SPINNIN' ON IT",
+            "artist": "NMIXX",
+            "votes": 229
+        },
+        {
+            "id": "i-love-you",
+            "rank": 5,
+            "title": "오늘만 I LOVE YOU",
+            "artist": "BOYNEXTDOOR",
+            "votes": 205
+        },
+        {
+            "id": "like-jennie",
+            "rank": 6,
+            "title": "like JENNIE",
+            "artist": "제니",
+            "votes": 179
+        },
+        {
+            "id": "know-about-me",
+            "rank": 7,
+            "title": "KNOW ABOUT ME",
+            "artist": "NMIXX",
+            "votes": 158
+        },
+        {
+            "id": "rebel-heart",
+            "rank": 8,
+            "title": "REBEL HEART",
+            "artist": "IVE",
+            "votes": 144
+        }
+    ],
+    "statistics": [
+        {
+            "id": "song-of-year",
+            "title": "올해의 노래",
+            "englishTitle": "Song of the Year",
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "Blue Valentine",
+                    "artist": "NMIXX",
+                    "votes": 420,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739"
+                }
+            ]
+        },
+        {
+            "id": "album-of-year",
+            "title": "올해의 앨범",
+            "englishTitle": "Album of the Year",
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "Golden",
+                    "artist": "HUNTR/X",
+                    "votes": 306,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/382602/38260294.jpg?version=20261110010204"
+                }
+            ]
+        },
+        {
+            "id": "music-video-of-year",
+            "title": "올해의 뮤비",
+            "englishTitle": "Music Video of the Year",
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "FAMOUS",
+                    "artist": "ALLDAY PROJECT",
+                    "votes": 283,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41214/4121434.jpg?version=20260306032521"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+<script lang="ts">
+  import "#lib/css/megaato.css";
+  import "#lib/css/mdq.css";
+  const awardYears = [2025];
+</script>
+
+<main class="about-page">
+  <section class="award-year-select">
+    <header class="award-year-header">
+      <span class="award-year-eyebrow">LUNGMAN PICK</span>
+      <h1>렁만픽 목록</h1>
+      <p>원하는 연도의 렁만픽 목록을 선택하세요.</p>
+    </header>
+
+    <nav class="award-year-list">
+      {#each awardYears as year}
+        <a class="award-year-item" href={`/contact/swi/${year}`}>
+          <span class="award-year-number">
+            {year}
+          </span>
+
+          <span class="award-year-label">
+            {String(year).slice(2)}년 렁만픽 목록 보기
+          </span>
+
+          <span class="award-year-arrow">→</span>
+        </a>
+      {/each}
+    </nav>
+  </section>
+</main>

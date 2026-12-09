@@ -1,0 +1,288 @@
+.longmanpick-page {
+    width: calc(100% - 64px);
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 55px 0 100px;
+    color: var(--page-text);
+    box-sizing: border-box;
+}
+
+/* 헤더 */
+
+.lp-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.lp-header>span {
+    color: var(--page-text);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.lp-header h1 {
+    margin: 12px 0;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.lp-header p {
+    color: var(--page-text);
+    font-size: 14px;
+}
+
+/* 공통 섹션 */
+
+.lp-section {
+    margin-bottom: 85px;
+}
+
+.lp-section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid var(--line);
+}
+
+.lp-section-header>div>span {
+    color: var(--page-text);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.lp-section-header h2 {
+    margin: 7px 0 0;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.lp-total {
+    color: var(--page-text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* 그래프 */
+
+.lp-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.lp-chart-axis {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px 8px;
+    color: var(--page-text);
+    font-size: 12px;
+}
+
+.lp-chart-row {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr) 65px;
+    align-items: center;
+    gap: 16px;
+}
+
+.lp-rank {
+    color: var(--page-text);
+    font-size: 15px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.lp-chart-content {
+    min-width: 0;
+}
+
+.lp-song-info {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+
+.lp-song-info strong {
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.lp-song-info span {
+    color: var(--page-text);
+    font-size: 12px;
+}
+
+.lp-bar-track {
+    width: 100%;
+    height: 25px;
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--sb);
+}
+
+.lp-bar {
+    height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #3d73cb, #a8d8f7);
+    transition: width 0.4s ease;
+}
+
+.lp-votes {
+    font-size: 14px;
+    font-weight: 750;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 통계 */
+
+.lp-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.lp-stat-card {
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--sb);
+}
+
+.lp-stat-card>header {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.lp-stat-card>header span {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.lp-stat-card>header small {
+    color: var(--page-text);
+    font-size: 12px;
+}
+
+.lp-stat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.lp-stat-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.lp-stat-item img,
+.lp-stat-placeholder {
+    width: 76px;
+    height: 76px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+.lp-stat-placeholder {
+    display: grid;
+    place-items: center;
+    background: var(--page-bg);
+    color: var(--tc);
+    font-size: 24px;
+}
+
+.lp-stat-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.lp-stat-info>span {
+    color: var(--nc);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.lp-stat-info strong {
+    font-size: 14px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.lp-stat-info small {
+    color: var(--page-text);
+    font-size: 12px;
+}
+
+.lp-stat-votes {
+    align-self: flex-end;
+    padding-bottom: 2px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* 반응형 */
+
+@media (max-width: 850px) {
+    .lp-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .longmanpick-page {
+        width: calc(100% - 32px);
+        padding-top: 35px;
+    }
+
+    .lp-header h1 {
+        font-size: 27px;
+    }
+
+    .lp-section {
+        margin-bottom: 60px;
+    }
+
+    .lp-section-header h2 {
+        font-size: 22px;
+    }
+
+    .lp-chart-row {
+        grid-template-columns: 28px minmax(0, 1fr) 48px;
+        gap: 9px;
+    }
+
+    .lp-song-info {
+        flex-wrap: wrap;
+        gap: 3px 8px;
+    }
+
+    .lp-song-info strong {
+        font-size: 13px;
+    }
+
+    .lp-song-info span {
+        font-size: 11px;
+    }
+
+    .lp-bar-track {
+        height: 20px;
+    }
+
+    .lp-stat-grid {
+        grid-template-columns: 1fr;
+    }
+}
