@@ -1,3 +1,27 @@
+:root {
+    --bc: #e4e9f7;
+    --nc: #18a2e1;
+    --sn: #010718;
+    --tc: #fff;
+    --sb: #f2f2f2;
+    --st: #010718;
+
+    --page-text: #17191c;
+    --line: #dfe3eb;
+}
+
+html.dark {
+    --bc: #18191a;
+    --nc: #242526;
+    --sn: #242526;
+    --tc: #ccc;
+    --sb: #242526;
+    --st: #f5f5f5;
+
+    --page-text: #f1f1f1;
+    --line: #242526;
+}
+
 .make-page {
     width: calc(100% - 64px);
     max-width: 1200px;
@@ -13,7 +37,7 @@
 }
 
 .make-header>span {
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -26,7 +50,7 @@
 }
 
 .make-header p {
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 14px;
 }
 
@@ -51,6 +75,7 @@
     color: var(--page-text);
     text-align: left;
     cursor: pointer;
+    text-decoration: none;
 }
 
 .make-year-item strong {
@@ -60,7 +85,7 @@
 
 .make-year-item span:nth-child(2) {
     flex: 1;
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 14px;
 }
 
@@ -94,7 +119,7 @@
 }
 
 .make-section-heading span {
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 13px;
 }
 
@@ -113,7 +138,7 @@
     display: flex;
     gap: 14px;
     margin-bottom: 14px;
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 12px;
 }
 
@@ -169,7 +194,7 @@
 .make-entry-input label {
     font-size: 12px;
     font-weight: 700;
-    color: var(--tc);
+    color: var(--page-text);
 }
 
 .make-entry-input input {
@@ -179,7 +204,7 @@
     box-sizing: border-box;
     border: 1px solid var(--line);
     border-radius: 9px;
-    background: var(--sn);
+    background: var(--sb);
     color: var(--page-text);
     font: inherit;
     outline: none;
@@ -258,7 +283,7 @@
     overflow-y: auto;
     border: 1px solid var(--line);
     border-radius: 10px;
-    background: var(--sn);
+    background: var(--sb);
 }
 
 .make-search-item {
@@ -310,19 +335,14 @@
 
 .make-search-info span,
 .make-selected-info span {
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 12px;
 }
 
 .make-search-info small,
 .make-selected-info small {
-    color: var(--tc);
+    color: var(--page-text);
     font-size: 11px;
-}
-
-.make-search-rank {
-    color: var(--tc);
-    font-size: 12px;
 }
 
 /* 선택한 곡 */
