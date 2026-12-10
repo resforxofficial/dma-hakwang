@@ -1,0 +1,95 @@
+{
+    "year": 2025,
+    "totalVotes": 2397,
+    "graph": [
+        {
+            "id": "allday-project",
+            "rank": 1,
+            "artist": "올데이 프로젝트",
+            "votes": 613
+        },
+        {
+            "id": "hearts-to-hearts",
+            "rank": 2,
+            "artist": "하츠투하츠",
+            "votes": 545
+        },
+        {
+            "id": "cortis",
+            "rank": 3,
+            "artist": "코르티스",
+            "votes": 411
+        },
+        {
+            "id": "kickflip",
+            "rank": 4,
+            "artist": "킥플립",
+            "votes": 278
+        },
+        {
+            "id": "kiikii",
+            "rank": 5,
+            "artist": "키키",
+            "votes": 268
+        },
+        {
+            "id": "baby-dont-cry",
+            "rank": 6,
+            "artist": "베이비돈크라이",
+            "votes": 55
+        },
+        {
+            "id": "ahop",
+            "rank": 7,
+            "artist": "아홉",
+            "votes": 50
+        },
+        {
+            "id": "close-your-eyes",
+            "rank": 8,
+            "artist": "클로즈유어아이즈",
+            "votes": 46
+        }
+    ],
+    "statistics": [
+        {
+            "id": "song-of-iconic1",
+            "title": "올해의 신인",
+            "englishTitle": "iconic of the Year",
+            "items": [
+                {
+                    "rank": 1,
+                    "artist": "올데이 프로젝트",
+                    "votes": 613,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41214/4121434.jpg?version=20260306032521"
+                }
+            ]
+        },
+        {
+            "id": "song-of-iconic2",
+            "title": "올해의 신인",
+            "englishTitle": "iconic of the Year",
+            "items": [
+                {
+                    "rank": 2,
+                    "artist": "하츠투하츠",
+                    "votes": 545,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41214/4121497.jpg?version=20261027054851"
+                }
+            ]
+        },
+        {
+            "id": "song-of-iconic3",
+            "title": "올해의 신인",
+            "englishTitle": "iconic of the Year",
+            "items": [
+                {
+                    "rank": 3,
+                    "artist": "코르티스",
+                    "votes": 411,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41249/4124997.jpg?version=20250929000003"
+                }
+            ]
+        }
+    ]
+}

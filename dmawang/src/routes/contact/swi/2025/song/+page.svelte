@@ -15,7 +15,6 @@
 
 <main class="longmanpick-page">
   <!-- 헤더 -->
-
   <header class="lp-header">
     <span>LONGMAN PICK 2025</span>
     <h1>렁만픽 투표 결과</h1>

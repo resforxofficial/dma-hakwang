@@ -14,7 +14,7 @@
 
     <nav class="award-year-list">
       {#each awardYears as year}
-        <a class="award-year-item" href={`/contact/swi/${year}`}>
+        <a class="award-year-item" href={`/contact/swi`}>
           <span class="award-year-number">
             {year}
           </span>

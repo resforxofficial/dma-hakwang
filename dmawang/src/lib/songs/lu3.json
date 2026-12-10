@@ -1,0 +1,106 @@
+{
+    "year": 2025,
+    "totalVotes": 3995,
+    "graph": [
+        {
+            "id": "blue-valentine",
+            "rank": 1,
+            "title": "Blue Valentine",
+            "artist": "NMIXX",
+            "votes": 233
+        },
+        {
+            "id": "spinnin-on-it",
+            "rank": 2,
+            "title": "SPINNIN' ON IT",
+            "artist": "NMIXX",
+            "votes": 169
+        },
+        {
+            "id": "know-about-me",
+            "rank": 3,
+            "title": "KNOW ABOUT ME",
+            "artist": "NMIXX",
+            "votes": 163
+        },
+        {
+            "id": "high-horse",
+            "rank": 4,
+            "title": "High Horse",
+            "artist": "NMIXX",
+            "votes": 136
+        },
+        {
+            "id": "famous",
+            "rank": 5,
+            "title": "FAMOUS",
+            "artist": "ALLDAY PROJECT",
+            "votes": 133
+        },
+        {
+            "id": "i-do-me",
+            "rank": 6,
+            "title": "I DO ME",
+            "artist": "KIIKII",
+            "votes": 125
+        },
+        {
+            "id": "zen",
+            "rank": 7,
+            "title": "ZEN",
+            "artist": "JENNIE",
+            "votes": 106
+        },
+        {
+            "id": "today-i-love-you",
+            "rank": 8,
+            "title": "오늘만 I LOVE YOU",
+            "artist": "BOYNEXTDOOR",
+            "votes": 96
+        }
+    ],
+    "statistics": [
+        {
+            "id": "song-of-mv1",
+            "title": "올해의 뮤직비디오",
+            "englishTitle": "MV of the Year",
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "Blue Valentine",
+                    "artist": "NMIXX",
+                    "votes": 233,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739"
+                }
+            ]
+        },
+        {
+            "id": "song-of-mv2",
+            "title": "올해의 뮤직비디오",
+            "englishTitle": "MV of the Year",
+            "items": [
+                {
+                    "rank": 2,
+                    "title": "SPINNIN' ON IT",
+                    "artist": "NMIXX",
+                    "votes": 169,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739"
+                }
+            ]
+        },
+        {
+            "id": "song-of-mv3",
+            "title": "올해의 뮤직비디오",
+            "englishTitle": "MV of the Year",
+            "items": [
+                {
+                    "rank": 3,
+                    "title": "High Horse",
+                    "artist": "NMIXX",
+                    "votes": 163,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/207092/20709260.jpg?version=20261029131020"
+                }
+            ]
+        }
+    ]
+}

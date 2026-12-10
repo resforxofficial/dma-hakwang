@@ -1,0 +1,106 @@
+{
+    "year": 2025,
+    "totalVotes": 3995,
+    "graph": [
+        {
+            "id": "blue-valentine",
+            "rank": 1,
+            "title": "Blue Valentine",
+            "artist": "NMIXX",
+            "votes": 465
+        },
+        {
+            "id": "fe3o4-foward",
+            "rank": 2,
+            "title": "Fe3O4: FORWARD",
+            "artist": "NMIXX",
+            "votes": 247
+        },
+        {
+            "id": "ruby",
+            "rank": 3,
+            "title": "Ruby",
+            "artist": "JENNIE",
+            "votes": 225
+        },
+        {
+            "id": "eros",
+            "rank": 4,
+            "title": "EROS",
+            "artist": "이찬혁",
+            "votes": 145
+        },
+        {
+            "id": "bomb",
+            "rank": 5,
+            "title": "bomb",
+            "artist": "아일릿",
+            "votes": 121
+        },
+        {
+            "id": "ive-empathy",
+            "rank": 6,
+            "title": "IVE EMPATHY",
+            "artist": "IVE",
+            "votes": 114
+        },
+        {
+            "id": "ubermensch",
+            "rank": 7,
+            "title": "Übermensch",
+            "artist": "G-DRAGON",
+            "votes": 112
+        },
+        {
+            "id": "color-outside",
+            "rank": 8,
+            "title": "COLOR OUTSIDE THE LINES",
+            "artist": "CORTIS",
+            "votes": 109
+        }
+    ],
+    "statistics": [
+        {
+            "id": "song-of-album1",
+            "title": "올해의 앨범",
+            "englishTitle": "Album of the Year",
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "Blue Valentine",
+                    "artist": "NMIXX",
+                    "votes": 465,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41299/4129960.jpg?version=20261029063739"
+                }
+            ]
+        },
+        {
+            "id": "song-of-album2",
+            "title": "올해의 앨범",
+            "englishTitle": "Album of the Year",
+            "items": [
+                {
+                    "rank": 2,
+                    "title": "Fe3O4: FORWARD",
+                    "artist": "NMIXX",
+                    "votes": 247,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/207092/20709260.jpg?version=20261029131020"
+                }
+            ]
+        },
+        {
+            "id": "song-of-album3",
+            "title": "올해의 앨범",
+            "englishTitle": "Album of the Year",
+            "items": [
+                {
+                    "rank": 3,
+                    "title": "Ruby",
+                    "artist": "JENNIE",
+                    "votes": 225,
+                    "thumbnail": "https://image.bugsm.co.kr/album/images/200/41159/4115971.jpg?version=20261027053947"
+                }
+            ]
+        }
+    ]
+}

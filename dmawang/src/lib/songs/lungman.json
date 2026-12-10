@@ -56,12 +56,12 @@
             "rank": 8,
             "title": "REBEL HEART",
             "artist": "IVE",
-            "votes": 144
+            "votes": 145
         }
     ],
     "statistics": [
         {
-            "id": "song-of-year",
+            "id": "song-of-year1",
             "title": "올해의 노래",
             "englishTitle": "Song of the Year",
             "items": [
@@ -75,12 +75,12 @@
             ]
         },
         {
-            "id": "album-of-year",
-            "title": "올해의 앨범",
+            "id": "song-of-year2",
+            "title": "올해의 노래",
             "englishTitle": "Album of the Year",
             "items": [
                 {
-                    "rank": 1,
+                    "rank": 2,
                     "title": "Golden",
                     "artist": "HUNTR/X",
                     "votes": 306,
@@ -89,12 +89,12 @@
             ]
         },
         {
-            "id": "music-video-of-year",
-            "title": "올해의 뮤비",
+            "id": "song-of-year3",
+            "title": "올해의 노래",
             "englishTitle": "Music Video of the Year",
             "items": [
                 {
-                    "rank": 1,
+                    "rank": 3,
                     "title": "FAMOUS",
                     "artist": "ALLDAY PROJECT",
                     "votes": 283,

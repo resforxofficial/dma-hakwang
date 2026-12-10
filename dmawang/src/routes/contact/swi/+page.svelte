@@ -4,22 +4,22 @@
 
   const categories = [
     {
-      id: "idol",
+      id: "song",
       title: "올해의 노래",
       englishTitle: "Song of the Year",
     },
     {
-      id: "song",
+      id: "album",
       title: "올해의 앨범",
       englishTitle: "Album of the Year",
     },
     {
-      id: "album",
+      id: "musvid",
       title: "올해의 뮤직비디오",
       englishTitle: "MV of the Year",
     },
     {
-      id: "music-video",
+      id: "iconic",
       title: "올해의 신인",
       englishTitle: "Iconic of the Year",
     },
@@ -36,7 +36,7 @@
 
     <nav class="award-year-list">
       {#each categories as category, index}
-        <a class="award-year-item" href={`/contact/2025/${category.id}`}>
+        <a class="award-year-item" href={`/contact/swi/2025/${category.id}`}>
           <span class="award-year-number">
             {String(index + 1).padStart(2, "0")}
           </span>
